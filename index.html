@@ -3,86 +3,162 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CREAM PEMUTIH DAYAK - BERKAH SUKSES SELALU</title>
+<title>Cream Pemutih Dayak Original</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
-  body { background: #0f1115; color: #f3efe6; padding: 16px; min-height: 100vh; }
+  body { background: #0e1014; color: #f3efe6; padding: 14px; min-height: 100vh; }
   .wrap { max-width: 520px; margin: 0 auto; }
+
   .header-card {
-    background: #181b22;
-    border: 1px solid #2e291d;
-    border-radius: 14px;
-    padding: 18px 16px;
+    background: linear-gradient(180deg, #1b1e26 0%, #14171d 100%);
+    border: 1px solid #2b303c;
+    border-radius: 18px;
+    padding: 22px 18px 20px;
     text-align: center;
-    position: relative;
+    margin-bottom: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  }
+  .top-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    color: #e5b857;
+    background: #272214;
+    border: 1px solid #44381a;
+    padding: 6px 14px;
+    border-radius: 999px;
     margin-bottom: 14px;
   }
-  .crown { position: absolute; top: 12px; right: 14px; font-size: 20px; cursor: pointer; user-select: none; }
-  .brand-title { color: #e5b857; font-size: 18px; font-weight: 700; letter-spacing: 0.6px; }
-  .brand-sub { color: #c8bfa8; font-size: 12px; font-weight: 700; letter-spacing: 1px; margin-top: 4px; }
-  .badges { display: flex; justify-content: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-  .badge-sales { background: #192638; color: #dbeafe; border: 1px solid #2c4363; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; }
-  .badge-rating { background: #262012; color: #f5c85c; border: 1px solid #4a3b18; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; }
-  .list { display: flex; flex-direction: column; gap: 10px; }
+  .brand-title {
+    color: #f3c65f;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    line-height: 1.25;
+  }
+  .header-note {
+    color: #b7beca;
+    font-size: 13px;
+    margin-top: 8px;
+    line-height: 1.4;
+  }
+  .divider {
+    height: 1px;
+    background: #282d38;
+    margin: 16px 0 14px;
+  }
+  .stats-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+  }
+  .stat-box {
+    text-align: center;
+  }
+  .stat-top {
+    font-size: 17px;
+    font-weight: 700;
+    color: #f3c65f;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    line-height: 1.2;
+  }
+  .stars {
+    color: #f3c65f;
+    letter-spacing: 0.5px;
+    font-size: 15px;
+  }
+  .stat-sub {
+    color: #c3c9d4;
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  .bottom-green-bar {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #232833;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    font-weight: 700;
+    color: #2e9e5b;
+  }
+  .green-stars {
+    color: #2e9e5b;
+    letter-spacing: 1px;
+    font-size: 14px;
+  }
+
+  .list { display: flex; flex-direction: column; gap: 14px; }
   .card {
-    background: #181b22;
-    border: 1px solid #262b36;
-    border-radius: 12px;
-    padding: 12px 14px;
+    background: #171a22;
+    border: 1px solid #2b313e;
+    border-radius: 14px;
+    padding: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  }
+  .thumb {
+    width: 100%;
+    height: 230px;
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: center top;
+    border: 1px solid #3c3320;
+    background: #101217;
+    display: block;
+  }
+  .meta {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 2px 4px;
   }
-  .left { display: flex; align-items: center; gap: 12px; min-width: 0; }
-  .thumb {
-    width: 58px;
-    height: 58px;
-    border-radius: 10px;
-    object-fit: cover;
-    border: 1px solid #3a3220;
-    background: #111318;
-    flex-shrink: 0;
+  .buyer-name {
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
   }
-  .buyer-name { font-size: 16px; font-weight: 700; color: #ffffff; }
-  .buyer-city { font-size: 14px; color: #b8b09e; text-align: right; white-space: nowrap; }
-  .admin-panel {
-    display: none;
-    background: #151921;
-    border: 1px solid #4a3b18;
-    border-radius: 12px;
-    padding: 14px;
-    margin-bottom: 14px;
+  .buyer-city {
+    font-size: 13px;
+    font-weight: 700;
+    color: #e5b857;
+    background: #231e13;
+    border: 1px solid #473818;
+    padding: 4px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
   }
-  .admin-panel.active { display: block; }
-  .admin-title { color: #e5b857; font-size: 14px; font-weight: 700; margin-bottom: 10px; }
-  .admin-row { display: flex; gap: 8px; flex-wrap: wrap; }
-  .admin-panel input {
-    flex: 1; min-width: 140px; background: #0f1115; color: #fff;
-    border: 1px solid #333946; border-radius: 8px; padding: 8px 10px; font-size: 14px;
-  }
-  .btn-gold { background: #d4a437; color: #111318; border: none; border-radius: 8px; padding: 8px 12px; font-weight: 700; cursor: pointer; }
-  .btn-close { background: #262b36; color: #e5e7eb; border: none; border-radius: 8px; padding: 8px 12px; font-weight: 700; cursor: pointer; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="header-card">
-    <div class="crown" id="crownBtn" title="Admin">👑</div>
-    <div class="brand-title">CREAM PEMUTIH DAYAK</div>
-    <div class="brand-sub">BERKAH SUKSES SELALU</div>
-    <div class="badges">
-      <div class="badge-sales" id="salesBadge">10RB+ Terjual</div>
-      <div class="badge-rating">★★★★★ 5.0</div>
+    <div class="top-tag">TESTIMONI PEMBELI RESMI</div>
+    <div class="brand-title">Cream Pemutih Dayak Original</div>
+    <div class="header-note">Kumpulan foto pembeli dengan jar produk asli.</div>
+    <div class="divider"></div>
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="stat-top"><span>5.0</span><span class="stars">★★★★★</span></div>
+        <div class="stat-sub">Rating Pembeli</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-top">1.500+</div>
+        <div class="stat-sub">Total Pembelian Produk</div>
+      </div>
     </div>
-  </div>
-
-  <div class="admin-panel" id="adminPanel">
-    <div class="admin-title">Panel Admin (Update Terjual)</div>
-    <div class="admin-row">
-      <input type="text" id="salesInput" placeholder="Contoh: 12RB+ Terjual">
-      <button class="btn-gold" id="saveSalesBtn">Simpan</button>
-      <button class="btn-close" id="closeAdminBtn">Tutup</button>
+    <div class="bottom-green-bar">
+      <span class="green-stars">★★★★★</span>
+      <span>13RB+ pengunjung situs ini</span>
     </div>
   </div>
 
@@ -90,7 +166,6 @@
 </div>
 
 <script>
-const ADMIN_PIN = "1234";
 const buyers = [
   { name: "Ambar", city: "Bangkalan", img1: "Foto1.jpg", img2: "foto1.jpg" },
   { name: "Lenita", city: "Nias", img1: "Foto2.jpg", img2: "foto2.jpg" },
@@ -107,49 +182,13 @@ buyers.forEach(item => {
   const card = document.createElement("div");
   card.className = "card";
   card.innerHTML = `
-    <div class="left">
-      <img class="thumb" src="${item.img1}" onerror="this.onerror=null;this.src='${item.img2}';" alt="${item.name}">
+    <img class="thumb" src="${item.img1}" onerror="this.onerror=null;this.src='${item.img2}';" alt="${item.name}">
+    <div class="meta">
       <div class="buyer-name">${item.name}</div>
+      <div class="buyer-city">${item.city}</div>
     </div>
-    <div class="buyer-city">${item.city}</div>
   `;
   listEl.appendChild(card);
-});
-
-const salesBadge = document.getElementById("salesBadge");
-const savedSales = localStorage.getItem("cpd_sales_badge");
-if (savedSales) salesBadge.textContent = savedSales;
-
-let taps = 0, tapTimer = null;
-const crownBtn = document.getElementById("crownBtn"), adminPanel = document.getElementById("adminPanel"), salesInput = document.getElementById("salesInput");
-
-crownBtn.addEventListener("click", () => {
-  taps++;
-  clearTimeout(tapTimer);
-  tapTimer = setTimeout(() => { taps = 0; }, 900);
-  if (taps >= 3) {
-    taps = 0;
-    const pin = prompt("Masukkan PIN Admin:");
-    if (pin === ADMIN_PIN) {
-      salesInput.value = salesBadge.textContent;
-      adminPanel.classList.add("active");
-    } else if (pin !== null) {
-      alert("PIN salah.");
-    }
-  }
-});
-
-document.getElementById("saveSalesBtn").addEventListener("click", () => {
-  const val = salesInput.value.trim();
-  if (val) {
-    salesBadge.textContent = val;
-    localStorage.setItem("cpd_sales_badge", val);
-  }
-  adminPanel.classList.remove("active");
-});
-
-document.getElementById("closeAdminBtn").addEventListener("click", () => {
-  adminPanel.classList.remove("active");
 });
 </script>
 </body>
