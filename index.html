@@ -1,8 +1,249 @@
-​foto1.jpg
-foto2.jpg
-foto3.jpg
-foto4.jpg
-foto5.jpg
-foto6.jpg
-foto7.jpg
-foto8.jpg
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testimoni Cream Pemutih Dayak Original</title>
+  <style>
+    :root {
+      --bg: #111315;
+      --card: #1b1e23;
+      --gold: #d4af37;
+      --gold-soft: #f0d77a;
+      --text: #f4f1ea;
+      --muted: #b5b0a4;
+      --wa: #1fa855;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+      padding: 16px 14px 90px;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(160deg, #1b1e23, #131518);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 14px;
+      padding: 18px 16px;
+      margin-bottom: 14px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      color: var(--gold-soft);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      letter-spacing: 0.4px;
+    }
+    h1 {
+      font-size: 20px;
+      color: var(--gold-soft);
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+    .sub {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .filters {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+    }
+    .chip {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 12px;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--gold);
+      color: #111315;
+      border-color: var(--gold);
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .item {
+      background: var(--card);
+      border: 1px solid rgba(212, 175, 55, 0.22);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .item img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      display: block;
+      background: #0b0c0e;
+    }
+    .caption {
+      padding: 9px 10px;
+      font-size: 12px;
+      color: var(--text);
+      line-height: 1.35;
+    }
+    .caption span {
+      display: block;
+      color: var(--gold-soft);
+      font-size: 11px;
+      margin-top: 2px;
+    }
+    .wa-btn {
+      position: fixed;
+      left: 50%;
+      bottom: 16px;
+      transform: translateX(-50%);
+      width: calc(100% - 28px);
+      max-width: 652px;
+      background: var(--wa);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      text-align: center;
+      padding: 13px 16px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      z-index: 20;
+    }
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 40;
+    }
+    .modal.open { display: flex; }
+    .modal-box {
+      background: var(--card);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      border-radius: 14px;
+      max-width: 480px;
+      width: 100%;
+      overflow: hidden;
+    }
+    .modal-box img {
+      width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+      background: #0c0d10;
+      display: block;
+    }
+    .modal-foot {
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+    }
+    .close-btn {
+      background: var(--gold);
+      color: #111315;
+      border: none;
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="badge">TESTIMONI PEMBELI RESMI</div>
+      <h1>Cream Pemutih Dayak Original</h1>
+      <p class="sub">Kumpulan foto pembeli dengan jar produk asli. Ketuk foto untuk memperbesar.</p>
+    </div>
+
+    <div class="filters">
+      <button class="chip active" data-filter="all">Semua (8)</button>
+      <button class="chip" data-filter="cerah">Kulit Cerah</button>
+      <button class="chip" data-filter="repeat">Repeat Order</button>
+    </div>
+
+    <div class="grid" id="gallery"></div>
+  </div>
+
+  <a class="wa-btn" href="https://wa.me/628XXXXXXXXXX?text=Halo%20Kak%2C%20saya%20mau%20order%20Cream%20Pemutih%20Dayak%20Original" target="_blank" rel="noopener">
+    Pesan via WhatsApp Sekarang
+  </a>
+
+  <div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+    <div class="modal-box">
+      <img id="modalImg" src="" alt="Preview Testimoni" />
+      <div class="modal-foot">
+        <span id="modalCaption"></span>
+        <button class="close-btn" onclick="closeModal()">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const data = [
+      { src: "foto1.jpg", title: "Testimoni Pembeli #1", tag: "cerah", label: "Kulit Cerah" },
+      { src: "foto2.jpg", title: "Testimoni Pembeli #2", tag: "repeat", label: "Repeat Order" },
+      { src: "foto3.jpg", title: "Testimoni Pembeli #3", tag: "cerah", label: "Kulit Cerah" },
+      { src: "foto4.jpg", title: "Testimoni Pembeli #4", tag: "repeat", label: "Repeat Order" },
+      { src: "foto5.jpg", title: "Testimoni Pembeli #5", tag: "cerah", label: "Kulit Cerah" },
+      { src: "foto6.jpg", title: "Testimoni Pembeli #6", tag: "repeat", label: "Repeat Order" },
+      { src: "foto7.jpg", title: "Testimoni Pembeli #7", tag: "cerah", label: "Kulit Cerah" },
+      { src: "foto8.jpg", title: "Testimoni Pembeli #8", tag: "repeat", label: "Repeat Order" }
+    ];
+
+    const gallery = document.getElementById("gallery");
+    const chips = document.querySelectorAll(".chip");
+
+    function render(filter) {
+      const list = filter === "all" ? data : data.filter(d => d.tag === filter);
+      gallery.innerHTML = list.map(d => `
+        <div class="item" onclick="openModal('${d.src}', '${d.title} - ${d.label}')">
+          <img src="${d.src}" alt="${d.title}" loading="lazy" />
+          <div class="caption">${d.title}<span>${d.label}</span></div>
+        </div>
+      `).join("");
+    }
+
+    chips.forEach(btn => {
+      btn.addEventListener("click", () => {
+        chips.forEach(c => c.classList.remove("active"));
+        btn.classList.add("active");
+        render(btn.dataset.filter);
+      });
+    });
+
+    function openModal(src, cap) {
+      document.getElementById("modalImg").src = src;
+      document.getElementById("modalCaption").textContent = cap;
+      document.getElementById("modal").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("modal").classList.remove("open");
+    }
+
+    render("all");
+  </script>
+</body>
+</html>
