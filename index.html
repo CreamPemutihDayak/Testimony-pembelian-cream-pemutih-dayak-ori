@@ -3,247 +3,290 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Testimoni Cream Pemutih Dayak Original</title>
+  <title>Testimoni Pembeli - Cream Pemutih Dayak Berkah Sukses Selalu</title>
   <style>
-    :root {
-      --bg: #111315;
-      --card: #1b1e23;
-      --gold: #d4af37;
-      --gold-soft: #f0d77a;
-      --text: #f4f1ea;
-      --muted: #b5b0a4;
-      --wa: #1fa855;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
     body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: system-ui, -apple-system, sans-serif;
-      padding: 16px 14px 90px;
+      background: #0d0f12;
+      color: #f3f4f6;
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 16px 14px 40px;
     }
-    .wrap { max-width: 680px; margin: 0 auto; }
-    .hero {
-      background: linear-gradient(160deg, #1b1e23, #131518);
-      border: 1px solid rgba(212, 175, 55, 0.35);
+    .header-box {
+      background: #161920;
+      border: 1px solid #2b303b;
       border-radius: 14px;
-      padding: 18px 16px;
-      margin-bottom: 14px;
+      padding: 20px 16px;
       text-align: center;
+      position: relative;
+      margin-bottom: 16px;
     }
-    .badge {
-      display: inline-block;
-      color: var(--gold-soft);
-      border: 1px solid rgba(212, 175, 55, 0.45);
-      border-radius: 999px;
-      padding: 4px 10px;
-      font-size: 11px;
-      font-weight: 600;
-      margin-bottom: 8px;
-      letter-spacing: 0.4px;
-    }
-    h1 {
+    .crown-btn {
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      background: transparent;
+      border: none;
       font-size: 20px;
-      color: var(--gold-soft);
-      line-height: 1.3;
-      margin-bottom: 6px;
-    }
-    .sub {
-      font-size: 13px;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-    .filters {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      padding-bottom: 6px;
-      margin-bottom: 14px;
-    }
-    .chip {
-      background: var(--card);
-      color: var(--muted);
-      border: 1px solid rgba(212, 175, 55, 0.25);
-      border-radius: 999px;
-      padding: 7px 13px;
-      font-size: 12px;
-      white-space: nowrap;
+      opacity: 0.45;
       cursor: pointer;
     }
-    .chip.active {
-      background: var(--gold);
-      color: #111315;
-      border-color: var(--gold);
+    .brand-title {
+      color: #e5b94c;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 4px;
+    }
+    .brand-sub {
+      color: #b8bec9;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+    }
+    .stats-row {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .stat-sold {
+      background: #132238;
+      color: #7cc4fa;
+      border: 1px solid #264773;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
       font-weight: 700;
     }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
+    .stat-rating {
+      background: #29210c;
+      color: #ffd43b;
+      border: 1px solid #5e4b16;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
     }
-    .item {
-      background: var(--card);
-      border: 1px solid rgba(212, 175, 55, 0.22);
+    .gallery-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card {
+      background: #161920;
+      border: 1px solid #262b36;
       border-radius: 12px;
       overflow: hidden;
-      cursor: pointer;
     }
-    .item img {
+    .card-img {
       width: 100%;
       aspect-ratio: 4 / 5;
       object-fit: cover;
       display: block;
-      background: #0b0c0e;
+      background: #101318;
     }
-    .caption {
-      padding: 9px 10px;
-      font-size: 12px;
-      color: var(--text);
-      line-height: 1.35;
-    }
-    .caption span {
-      display: block;
-      color: var(--gold-soft);
-      font-size: 11px;
-      margin-top: 2px;
-    }
-    .wa-btn {
-      position: fixed;
-      left: 50%;
-      bottom: 16px;
-      transform: translateX(-50%);
-      width: calc(100% - 28px);
-      max-width: 652px;
-      background: var(--wa);
-      color: #fff;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 14px;
-      text-align: center;
-      padding: 13px 16px;
-      border-radius: 12px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-      z-index: 20;
-    }
-    .modal {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.88);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 40;
-    }
-    .modal.open { display: flex; }
-    .modal-box {
-      background: var(--card);
-      border: 1px solid rgba(212, 175, 55, 0.4);
-      border-radius: 14px;
-      max-width: 480px;
-      width: 100%;
-      overflow: hidden;
-    }
-    .modal-box img {
-      width: 100%;
-      max-height: 70vh;
-      object-fit: contain;
-      background: #0c0d10;
-      display: block;
-    }
-    .modal-foot {
+    .card-footer {
       padding: 12px 14px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 10px;
-      font-size: 13px;
+      background: #191d26;
     }
-    .close-btn {
-      background: var(--gold);
-      color: #111315;
+    .buyer-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    .buyer-city {
+      font-size: 13px;
+      color: #cbd2dc;
+      font-weight: 600;
+    }
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-box {
+      width: 100%;
+      max-width: 360px;
+      background: #161920;
+      border: 1px solid #e5b94c;
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .modal-title {
+      color: #e5b94c;
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+    .input-field {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      border: 1px solid #353b48;
+      background: #0d0f12;
+      color: #ffffff;
+      font-size: 14px;
+    }
+    .btn-gold {
+      width: 100%;
+      padding: 11px;
       border: none;
       border-radius: 8px;
-      padding: 7px 12px;
+      background: #e5b94c;
+      color: #0d0f12;
       font-weight: 700;
+      font-size: 14px;
       cursor: pointer;
+    }
+    .btn-close {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #2b303b;
+      color: #f3f4f6;
+      font-weight: 700;
+      font-size: 13px;
+      margin-top: 8px;
+      cursor: pointer;
+    }
+    .hint-text {
+      font-size: 12px;
+      color: #9aa2b1;
+      margin-bottom: 10px;
+      line-height: 1.4;
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="hero">
-      <div class="badge">TESTIMONI PEMBELI RESMI</div>
-      <h1>Cream Pemutih Dayak Original</h1>
-      <p class="sub">Kumpulan foto pembeli dengan jar produk asli. Ketuk foto untuk memperbesar.</p>
+  <div class="header-box">
+    <button class="crown-btn" type="button" aria-label="Admin" onclick="tapCrown()">👑</button>
+    <div class="brand-title">CREAM PEMUTIH DAYAK</div>
+    <div class="brand-sub">BERKAH SUKSES SELALU</div>
+    <div class="stats-row">
+      <div class="stat-sold">10RB+ Terjual</div>
+      <div class="stat-rating">★★★★★ 5.0</div>
     </div>
-
-    <div class="filters">
-      <button class="chip active" data-filter="all">Semua (8)</button>
-      <button class="chip" data-filter="cerah">Kulit Cerah</button>
-      <button class="chip" data-filter="repeat">Repeat Order</button>
-    </div>
-
-    <div class="grid" id="gallery"></div>
   </div>
 
-  <a class="wa-btn" href="https://wa.me/628XXXXXXXXXX?text=Halo%20Kak%2C%20saya%20mau%20order%20Cream%20Pemutih%20Dayak%20Original" target="_blank" rel="noopener">
-    Pesan via WhatsApp Sekarang
-  </a>
+  <div class="gallery-list" id="galleryList"></div>
 
-  <div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-backdrop" id="adminModal">
     <div class="modal-box">
-      <img id="modalImg" src="" alt="Preview Testimoni" />
-      <div class="modal-foot">
-        <span id="modalCaption"></span>
-        <button class="close-btn" onclick="closeModal()">Tutup</button>
+      <div class="modal-title">Panel Admin Testimoni</div>
+      <div id="pinStep">
+        <div class="hint-text">Masukkan PIN admin untuk menambah testimoni baru di tampilan halaman ini.</div>
+        <input type="password" id="pinInput" class="input-field" placeholder="PIN Admin (default: 1234)" oninput="checkPin()" />
       </div>
+      <div id="formStep" style="display:none;">
+        <div class="hint-text">Pastikan nama file gambar (contoh: foto9.jpg) sudah diunggah ke repository GitHub.</div>
+        <input type="text" id="fileInput" class="input-field" placeholder="Nama file gambar (cth: foto9.jpg)" />
+        <input type="text" id="nameInput" class="input-field" placeholder="Nama pembeli (cth: Rina)" />
+        <input type="text" id="cityInput" class="input-field" placeholder="Kota / Daerah (cth: Surabaya)" />
+        <button class="btn-gold" type="button" onclick="saveTestimonial()">Simpan Testimoni</button>
+      </div>
+      <button class="btn-close" type="button" onclick="closeAdmin()">Tutup</button>
     </div>
   </div>
 
   <script>
-    const data = [
-      { src: "foto1.jpg", title: "Testimoni Pembeli #1", tag: "cerah", label: "Kulit Cerah" },
-      { src: "foto2.jpg", title: "Testimoni Pembeli #2", tag: "repeat", label: "Repeat Order" },
-      { src: "foto3.jpg", title: "Testimoni Pembeli #3", tag: "cerah", label: "Kulit Cerah" },
-      { src: "foto4.jpg", title: "Testimoni Pembeli #4", tag: "repeat", label: "Repeat Order" },
-      { src: "foto5.jpg", title: "Testimoni Pembeli #5", tag: "cerah", label: "Kulit Cerah" },
-      { src: "foto6.jpg", title: "Testimoni Pembeli #6", tag: "repeat", label: "Repeat Order" },
-      { src: "foto7.jpg", title: "Testimoni Pembeli #7", tag: "cerah", label: "Kulit Cerah" },
-      { src: "foto8.jpg", title: "Testimoni Pembeli #8", tag: "repeat", label: "Repeat Order" }
+    const testimonials = [
+      { img: "foto1.jpg", name: "Ambar", city: "Bangkalan" },
+      { img: "foto2.jpg", name: "Lenita", city: "Nias" },
+      { img: "foto3.jpg", name: "Maharani", city: "Cilacap" },
+      { img: "foto4.jpg", name: "Yuliana", city: "Denpasar" },
+      { img: "foto5.jpg", name: "Lilis", city: "Mojokerto" },
+      { img: "foto6.jpg", name: "Sarifa", city: "Madiun" },
+      { img: "foto7.jpg", name: "Dewiyanti", city: "Kotabaru" },
+      { img: "foto8.jpg", name: "Desi", city: "Kapuas" }
     ];
 
-    const gallery = document.getElementById("gallery");
-    const chips = document.querySelectorAll(".chip");
+    function renderGallery() {
+      const list = document.getElementById("galleryList");
+      list.innerHTML = "";
+      testimonials.forEach((item) => {
+        const card = document.createElement("div");
+        card.className = "card";
 
-    function render(filter) {
-      const list = filter === "all" ? data : data.filter(d => d.tag === filter);
-      gallery.innerHTML = list.map(d => `
-        <div class="item" onclick="openModal('${d.src}', '${d.title} - ${d.label}')">
-          <img src="${d.src}" alt="${d.title}" loading="lazy" />
-          <div class="caption">${d.title}<span>${d.label}</span></div>
-        </div>
-      `).join("");
-    }
+        const img = document.createElement("img");
+        img.className = "card-img";
+        img.src = item.img;
+        img.alt = "Testimoni " + item.name + " - " + item.city;
+        img.onerror = function () {
+          this.style.display = "none";
+        };
 
-    chips.forEach(btn => {
-      btn.addEventListener("click", () => {
-        chips.forEach(c => c.classList.remove("active"));
-        btn.classList.add("active");
-        render(btn.dataset.filter);
+        const footer = document.createElement("div");
+        footer.className = "card-footer";
+
+        const nameEl = document.createElement("span");
+        nameEl.className = "buyer-name";
+        nameEl.textContent = item.name;
+
+        const cityEl = document.createElement("span");
+        cityEl.className = "buyer-city";
+        cityEl.textContent = item.city;
+
+        footer.appendChild(nameEl);
+        footer.appendChild(cityEl);
+        card.appendChild(img);
+        card.appendChild(footer);
+        list.appendChild(card);
       });
-    });
-
-    function openModal(src, cap) {
-      document.getElementById("modalImg").src = src;
-      document.getElementById("modalCaption").textContent = cap;
-      document.getElementById("modal").classList.add("open");
     }
 
-    function closeModal() {
-      document.getElementById("modal").classList.remove("open");
+    let crownTaps = 0;
+    function tapCrown() {
+      crownTaps += 1;
+      if (crownTaps >= 3) {
+        crownTaps = 0;
+        document.getElementById("adminModal").style.display = "flex";
+      }
     }
 
-    render("all");
+    function checkPin() {
+      const val = document.getElementById("pinInput").value.trim();
+      if (val === "1234") {
+        document.getElementById("pinStep").style.display = "none";
+        document.getElementById("formStep").style.display = "block";
+      }
+    }
+
+    function saveTestimonial() {
+      const img = document.getElementById("fileInput").value.trim();
+      const name = document.getElementById("nameInput").value.trim();
+      const city = document.getElementById("cityInput").value.trim();
+      if (!img || !name || !city) return;
+      testimonials.unshift({ img, name, city });
+      renderGallery();
+      closeAdmin();
+    }
+
+    function closeAdmin() {
+      document.getElementById("adminModal").style.display = "none";
+      document.getElementById("pinInput").value = "";
+      document.getElementById("fileInput").value = "";
+      document.getElementById("nameInput").value = "";
+      document.getElementById("cityInput").value = "";
+      document.getElementById("pinStep").style.display = "block";
+      document.getElementById("formStep").style.display = "none";
+    }
+
+    renderGallery();
   </script>
 </body>
 </html>
