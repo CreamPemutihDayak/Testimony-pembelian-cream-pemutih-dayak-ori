@@ -6,16 +6,16 @@
 <title>Cream Pemutih Dayak Original</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
-  body { background: #0e1014; color: #f3efe6; padding: 14px; min-height: 100vh; }
+  body { background: #0e1014; color: #f3efe6; padding: 12px; min-height: 100vh; }
   .wrap { max-width: 520px; margin: 0 auto; }
 
   .header-card {
     background: linear-gradient(180deg, #1b1e26 0%, #14171d 100%);
     border: 1px solid #2b303c;
     border-radius: 18px;
-    padding: 22px 18px 20px;
+    padding: 20px 16px 18px;
     text-align: center;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
   }
   .top-tag {
@@ -28,25 +28,25 @@
     border: 1px solid #44381a;
     padding: 6px 14px;
     border-radius: 999px;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
   }
   .brand-title {
     color: #f3c65f;
-    font-size: 21px;
+    font-size: 20px;
     font-weight: 700;
     letter-spacing: 0.3px;
     line-height: 1.25;
   }
   .header-note {
     color: #b7beca;
-    font-size: 13px;
-    margin-top: 8px;
+    font-size: 12.5px;
+    margin-top: 7px;
     line-height: 1.4;
   }
   .divider {
     height: 1px;
     background: #282d38;
-    margin: 16px 0 14px;
+    margin: 14px 0 12px;
   }
   .stats-row {
     display: grid;
@@ -54,11 +54,9 @@
     gap: 10px;
     align-items: center;
   }
-  .stat-box {
-    text-align: center;
-  }
+  .stat-box { text-align: center; }
   .stat-top {
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     color: #f3c65f;
     display: inline-flex;
@@ -67,75 +65,65 @@
     gap: 5px;
     line-height: 1.2;
   }
-  .stars {
-    color: #f3c65f;
-    letter-spacing: 0.5px;
-    font-size: 15px;
-  }
-  .stat-sub {
-    color: #c3c9d4;
-    font-size: 12px;
-    margin-top: 4px;
-  }
+  .stars { color: #f3c65f; letter-spacing: 0.5px; font-size: 14px; }
+  .stat-sub { color: #c3c9d4; font-size: 12px; margin-top: 4px; }
   .bottom-green-bar {
-    margin-top: 14px;
-    padding-top: 12px;
+    margin-top: 12px;
+    padding-top: 11px;
     border-top: 1px solid #232833;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
     flex-wrap: wrap;
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 700;
     color: #2e9e5b;
   }
-  .green-stars {
-    color: #2e9e5b;
-    letter-spacing: 1px;
-    font-size: 14px;
-  }
+  .green-stars { color: #2e9e5b; letter-spacing: 1px; font-size: 13px; }
 
-  .list { display: flex; flex-direction: column; gap: 14px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
   .card {
     background: #171a22;
     border: 1px solid #2b313e;
-    border-radius: 14px;
-    padding: 12px;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
   }
   .thumb {
     width: 100%;
-    height: 230px;
-    border-radius: 10px;
+    height: 152px;
     object-fit: cover;
     object-position: center top;
-    border: 1px solid #3c3320;
     background: #101217;
     display: block;
   }
   .meta {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    margin-top: 10px;
-    padding: 2px 4px;
+    padding: 9px 10px 10px;
   }
   .buyer-name {
-    font-size: 17px;
+    font-size: 14.5px;
     font-weight: 700;
     color: #ffffff;
+    line-height: 1.25;
   }
-  .buyer-city {
-    font-size: 13px;
-    font-weight: 700;
-    color: #e5b857;
-    background: #231e13;
-    border: 1px solid #473818;
-    padding: 4px 10px;
-    border-radius: 999px;
-    white-space: nowrap;
+  .buyer-city-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #c8ced8;
+    line-height: 1.2;
+  }
+  .red-pin {
+    font-size: 12px;
+    line-height: 1;
+    flex-shrink: 0;
   }
 </style>
 </head>
@@ -162,7 +150,7 @@
     </div>
   </div>
 
-  <div class="list" id="testimonyList"></div>
+  <div class="grid" id="testimonyGrid"></div>
 </div>
 
 <script>
@@ -177,7 +165,7 @@ const buyers = [
   { name: "Desi", city: "Kapuas", img1: "Foto8.jpg", img2: "foto8.jpg" }
 ];
 
-const listEl = document.getElementById("testimonyList");
+const gridEl = document.getElementById("testimonyGrid");
 buyers.forEach(item => {
   const card = document.createElement("div");
   card.className = "card";
@@ -185,10 +173,10 @@ buyers.forEach(item => {
     <img class="thumb" src="${item.img1}" onerror="this.onerror=null;this.src='${item.img2}';" alt="${item.name}">
     <div class="meta">
       <div class="buyer-name">${item.name}</div>
-      <div class="buyer-city">${item.city}</div>
+      <div class="buyer-city-row"><span class="red-pin">📍</span><span>${item.city}</span></div>
     </div>
   `;
-  listEl.appendChild(card);
+  gridEl.appendChild(card);
 });
 </script>
 </body>
