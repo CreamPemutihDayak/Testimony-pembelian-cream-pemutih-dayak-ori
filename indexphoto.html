@@ -1,1 +1,156 @@
-foto1.jpg, foto2.jpg, foto3.jpg, foto4.jpg, foto5.jpg, foto6.jpg, foto7.jpg, foto8.jpg.
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CREAM PEMUTIH DAYAK - BERKAH SUKSES SELALU</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+  body { background: #0f1115; color: #f3efe6; padding: 16px; min-height: 100vh; }
+  .wrap { max-width: 520px; margin: 0 auto; }
+  .header-card {
+    background: #181b22;
+    border: 1px solid #2e291d;
+    border-radius: 14px;
+    padding: 18px 16px;
+    text-align: center;
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .crown { position: absolute; top: 12px; right: 14px; font-size: 20px; cursor: pointer; user-select: none; }
+  .brand-title { color: #e5b857; font-size: 18px; font-weight: 700; letter-spacing: 0.6px; }
+  .brand-sub { color: #c8bfa8; font-size: 12px; font-weight: 700; letter-spacing: 1px; margin-top: 4px; }
+  .badges { display: flex; justify-content: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+  .badge-sales { background: #192638; color: #dbeafe; border: 1px solid #2c4363; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+  .badge-rating { background: #262012; color: #f5c85c; border: 1px solid #4a3b18; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+  .list { display: flex; flex-direction: column; gap: 10px; }
+  .card {
+    background: #181b22;
+    border: 1px solid #262b36;
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .thumb {
+    width: 58px;
+    height: 58px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 1px solid #3a3220;
+    background: #111318;
+    flex-shrink: 0;
+  }
+  .buyer-name { font-size: 16px; font-weight: 700; color: #ffffff; }
+  .buyer-city { font-size: 14px; color: #b8b09e; text-align: right; white-space: nowrap; }
+  .admin-panel {
+    display: none;
+    background: #151921;
+    border: 1px solid #4a3b18;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 14px;
+  }
+  .admin-panel.active { display: block; }
+  .admin-title { color: #e5b857; font-size: 14px; font-weight: 700; margin-bottom: 10px; }
+  .admin-row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .admin-panel input {
+    flex: 1; min-width: 140px; background: #0f1115; color: #fff;
+    border: 1px solid #333946; border-radius: 8px; padding: 8px 10px; font-size: 14px;
+  }
+  .btn-gold { background: #d4a437; color: #111318; border: none; border-radius: 8px; padding: 8px 12px; font-weight: 700; cursor: pointer; }
+  .btn-close { background: #262b36; color: #e5e7eb; border: none; border-radius: 8px; padding: 8px 12px; font-weight: 700; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header-card">
+    <div class="crown" id="crownBtn" title="Admin">👑</div>
+    <div class="brand-title">CREAM PEMUTIH DAYAK</div>
+    <div class="brand-sub">BERKAH SUKSES SELALU</div>
+    <div class="badges">
+      <div class="badge-sales" id="salesBadge">10RB+ Terjual</div>
+      <div class="badge-rating">★★★★★ 5.0</div>
+    </div>
+  </div>
+
+  <div class="admin-panel" id="adminPanel">
+    <div class="admin-title">Panel Admin (Update Terjual)</div>
+    <div class="admin-row">
+      <input type="text" id="salesInput" placeholder="Contoh: 12RB+ Terjual">
+      <button class="btn-gold" id="saveSalesBtn">Simpan</button>
+      <button class="btn-close" id="closeAdminBtn">Tutup</button>
+    </div>
+  </div>
+
+  <div class="list" id="testimonyList"></div>
+</div>
+
+<script>
+const ADMIN_PIN = "1234";
+const buyers = [
+  { name: "Ambar", city: "Bangkalan", img1: "Foto1.jpg", img2: "foto1.jpg" },
+  { name: "Lenita", city: "Nias", img1: "Foto2.jpg", img2: "foto2.jpg" },
+  { name: "Maharani", city: "Cilacap", img1: "Foto3.jpg", img2: "foto3.jpg" },
+  { name: "Yuliana", city: "Denpasar", img1: "Foto4.jpg", img2: "foto4.jpg" },
+  { name: "Lilis", city: "Mojokerto", img1: "Foto5.jpg", img2: "foto5.jpg" },
+  { name: "Sarifa", city: "Madiun", img1: "Foto6.jpg", img2: "foto6.jpg" },
+  { name: "Dewiyanti", city: "Kotabaru", img1: "Foto7.jpg", img2: "foto7.jpg" },
+  { name: "Desi", city: "Kapuas", img1: "Foto8.jpg", img2: "foto8.jpg" }
+];
+
+const listEl = document.getElementById("testimonyList");
+buyers.forEach(item => {
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML = `
+    <div class="left">
+      <img class="thumb" src="${item.img1}" onerror="this.onerror=null;this.src='${item.img2}';" alt="${item.name}">
+      <div class="buyer-name">${item.name}</div>
+    </div>
+    <div class="buyer-city">${item.city}</div>
+  `;
+  listEl.appendChild(card);
+});
+
+const salesBadge = document.getElementById("salesBadge");
+const savedSales = localStorage.getItem("cpd_sales_badge");
+if (savedSales) salesBadge.textContent = savedSales;
+
+let taps = 0, tapTimer = null;
+const crownBtn = document.getElementById("crownBtn"), adminPanel = document.getElementById("adminPanel"), salesInput = document.getElementById("salesInput");
+
+crownBtn.addEventListener("click", () => {
+  taps++;
+  clearTimeout(tapTimer);
+  tapTimer = setTimeout(() => { taps = 0; }, 900);
+  if (taps >= 3) {
+    taps = 0;
+    const pin = prompt("Masukkan PIN Admin:");
+    if (pin === ADMIN_PIN) {
+      salesInput.value = salesBadge.textContent;
+      adminPanel.classList.add("active");
+    } else if (pin !== null) {
+      alert("PIN salah.");
+    }
+  }
+});
+
+document.getElementById("saveSalesBtn").addEventListener("click", () => {
+  const val = salesInput.value.trim();
+  if (val) {
+    salesBadge.textContent = val;
+    localStorage.setItem("cpd_sales_badge", val);
+  }
+  adminPanel.classList.remove("active");
+});
+
+document.getElementById("closeAdminBtn").addEventListener("click", () => {
+  adminPanel.classList.remove("active");
+});
+</script>
+</body>
+</html>
