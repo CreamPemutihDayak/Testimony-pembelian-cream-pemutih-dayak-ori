@@ -1,292 +1,156 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Testimoni Pembeli - Cream Pemutih Dayak Berkah Sukses Selalu</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
-    body {
-      background: #0d0f12;
-      color: #f3f4f6;
-      max-width: 520px;
-      margin: 0 auto;
-      padding: 16px 14px 40px;
-    }
-    .header-box {
-      background: #161920;
-      border: 1px solid #2b303b;
-      border-radius: 14px;
-      padding: 20px 16px;
-      text-align: center;
-      position: relative;
-      margin-bottom: 16px;
-    }
-    .crown-btn {
-      position: absolute;
-      top: 10px;
-      right: 12px;
-      background: transparent;
-      border: none;
-      font-size: 20px;
-      opacity: 0.45;
-      cursor: pointer;
-    }
-    .brand-title {
-      color: #e5b94c;
-      font-size: 20px;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-      margin-bottom: 4px;
-    }
-    .brand-sub {
-      color: #b8bec9;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      margin-bottom: 14px;
-    }
-    .stats-row {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .stat-sold {
-      background: #132238;
-      color: #7cc4fa;
-      border: 1px solid #264773;
-      padding: 8px 14px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 700;
-    }
-    .stat-rating {
-      background: #29210c;
-      color: #ffd43b;
-      border: 1px solid #5e4b16;
-      padding: 8px 14px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 700;
-    }
-    .gallery-list {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-    .card {
-      background: #161920;
-      border: 1px solid #262b36;
-      border-radius: 12px;
-      overflow: hidden;
-    }
-    .card-img {
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
-      display: block;
-      background: #101318;
-    }
-    .card-footer {
-      padding: 12px 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      background: #191d26;
-    }
-    .buyer-name {
-      font-size: 15px;
-      font-weight: 700;
-      color: #ffffff;
-    }
-    .buyer-city {
-      font-size: 13px;
-      color: #cbd2dc;
-      font-weight: 600;
-    }
-    .modal-backdrop {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.82);
-      z-index: 999;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-    .modal-box {
-      width: 100%;
-      max-width: 360px;
-      background: #161920;
-      border: 1px solid #e5b94c;
-      border-radius: 12px;
-      padding: 18px;
-    }
-    .modal-title {
-      color: #e5b94c;
-      font-size: 16px;
-      font-weight: 700;
-      margin-bottom: 12px;
-      text-align: center;
-    }
-    .input-field {
-      width: 100%;
-      padding: 10px 12px;
-      margin-bottom: 10px;
-      border-radius: 8px;
-      border: 1px solid #353b48;
-      background: #0d0f12;
-      color: #ffffff;
-      font-size: 14px;
-    }
-    .btn-gold {
-      width: 100%;
-      padding: 11px;
-      border: none;
-      border-radius: 8px;
-      background: #e5b94c;
-      color: #0d0f12;
-      font-weight: 700;
-      font-size: 14px;
-      cursor: pointer;
-    }
-    .btn-close {
-      width: 100%;
-      padding: 10px;
-      border: none;
-      border-radius: 8px;
-      background: #2b303b;
-      color: #f3f4f6;
-      font-weight: 700;
-      font-size: 13px;
-      margin-top: 8px;
-      cursor: pointer;
-    }
-    .hint-text {
-      font-size: 12px;
-      color: #9aa2b1;
-      margin-bottom: 10px;
-      line-height: 1.4;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CREAM PEMUTIH DAYAK - BERKAH SUKSES SELALU</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+  body { background: #0f1115; color: #f3efe6; padding: 16px; min-height: 100vh; }
+  .wrap { max-width: 520px; margin: 0 auto; }
+  .header-card {
+    background: #181b22;
+    border: 1px solid #2e291d;
+    border-radius: 14px;
+    padding: 18px 16px;
+    text-align: center;
+    position: relative;
+    margin-bottom: 14px;
+  }
+  .crown { position: absolute; top: 12px; right: 14px; font-size: 20px; cursor: pointer; user-select: none; }
+  .brand-title { color: #e5b857; font-size: 18px; font-weight: 700; letter-spacing: 0.6px; }
+  .brand-sub { color: #c8bfa8; font-size: 12px; font-weight: 700; letter-spacing: 1px; margin-top: 4px; }
+  .badges { display: flex; justify-content: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+  .badge-sales { background: #192638; color: #dbeafe; border: 1px solid #2c4363; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+  .badge-rating { background: #262012; color: #f5c85c; border: 1px solid #4a3b18; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+  .list { display: flex; flex-direction: column; gap: 10px; }
+  .card {
+    background: #181b22;
+    border: 1px solid #262b36;
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .thumb {
+    width: 58px;
+    height: 58px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 1px solid #3a3220;
+    background: #111318;
+    flex-shrink: 0;
+  }
+  .buyer-name { font-size: 16px; font-weight: 700; color: #ffffff; }
+  .buyer-city { font-size: 14px; color: #b8b09e; text-align: right; white-space: nowrap; }
+  .admin-panel {
+    display: none;
+    background: #151921;
+    border: 1px solid #4a3b18;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 14px;
+  }
+  .admin-panel.active { display: block; }
+  .admin-title { color: #e5b857; font-size: 14px; font-weight: 700; margin-bottom: 10px; }
+  .admin-row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .admin-panel input {
+    flex: 1; min-width: 140px; background: #0f1115; color: #fff;
+    border: 1px solid #333946; border-radius: 8px; padding: 8px 10px; font-size: 14px;
+  }
+  .btn-gold { background: #d4a437; color: #111318; border: none; border-radius: 8px; padding: 8px 12px; font-weight: 700; cursor: pointer; }
+  .btn-close { background: #262b36; color: #e5e7eb; border: none; border-radius: 8px; padding: 8px 12px; font-weight: 700; cursor: pointer; }
+</style>
 </head>
 <body>
-  <div class="header-box">
-    <button class="crown-btn" type="button" aria-label="Admin" onclick="tapCrown()">👑</button>
+<div class="wrap">
+  <div class="header-card">
+    <div class="crown" id="crownBtn" title="Admin">👑</div>
     <div class="brand-title">CREAM PEMUTIH DAYAK</div>
     <div class="brand-sub">BERKAH SUKSES SELALU</div>
-    <div class="stats-row">
-      <div class="stat-sold">10RB+ Terjual</div>
-      <div class="stat-rating">★★★★★ 5.0</div>
+    <div class="badges">
+      <div class="badge-sales" id="salesBadge">10RB+ Terjual</div>
+      <div class="badge-rating">★★★★★ 5.0</div>
     </div>
   </div>
 
-  <div class="gallery-list" id="galleryList"></div>
-
-  <div class="modal-backdrop" id="adminModal">
-    <div class="modal-box">
-      <div class="modal-title">Panel Admin Testimoni</div>
-      <div id="pinStep">
-        <div class="hint-text">Masukkan PIN admin untuk menambah testimoni baru di tampilan halaman ini.</div>
-        <input type="password" id="pinInput" class="input-field" placeholder="PIN Admin (default: 1234)" oninput="checkPin()" />
-      </div>
-      <div id="formStep" style="display:none;">
-        <div class="hint-text">Pastikan nama file gambar (contoh: foto9.jpg) sudah diunggah ke repository GitHub.</div>
-        <input type="text" id="fileInput" class="input-field" placeholder="Nama file gambar (cth: foto9.jpg)" />
-        <input type="text" id="nameInput" class="input-field" placeholder="Nama pembeli (cth: Rina)" />
-        <input type="text" id="cityInput" class="input-field" placeholder="Kota / Daerah (cth: Surabaya)" />
-        <button class="btn-gold" type="button" onclick="saveTestimonial()">Simpan Testimoni</button>
-      </div>
-      <button class="btn-close" type="button" onclick="closeAdmin()">Tutup</button>
+  <div class="admin-panel" id="adminPanel">
+    <div class="admin-title">Panel Admin (Update Terjual)</div>
+    <div class="admin-row">
+      <input type="text" id="salesInput" placeholder="Contoh: 12RB+ Terjual">
+      <button class="btn-gold" id="saveSalesBtn">Simpan</button>
+      <button class="btn-close" id="closeAdminBtn">Tutup</button>
     </div>
   </div>
 
-  <script>
-    const testimonials = [
-      { img: "foto1.jpg", name: "Ambar", city: "Bangkalan" },
-      { img: "foto2.jpg", name: "Lenita", city: "Nias" },
-      { img: "foto3.jpg", name: "Maharani", city: "Cilacap" },
-      { img: "foto4.jpg", name: "Yuliana", city: "Denpasar" },
-      { img: "foto5.jpg", name: "Lilis", city: "Mojokerto" },
-      { img: "foto6.jpg", name: "Sarifa", city: "Madiun" },
-      { img: "foto7.jpg", name: "Dewiyanti", city: "Kotabaru" },
-      { img: "foto8.jpg", name: "Desi", city: "Kapuas" }
-    ];
+  <div class="list" id="testimonyList"></div>
+</div>
 
-    function renderGallery() {
-      const list = document.getElementById("galleryList");
-      list.innerHTML = "";
-      testimonials.forEach((item) => {
-        const card = document.createElement("div");
-        card.className = "card";
+<script>
+const ADMIN_PIN = "1234";
+const buyers = [
+  { name: "Ambar", city: "Bangkalan", img1: "Foto1.jpg", img2: "foto1.jpg" },
+  { name: "Lenita", city: "Nias", img1: "Foto2.jpg", img2: "foto2.jpg" },
+  { name: "Maharani", city: "Cilacap", img1: "Foto3.jpg", img2: "foto3.jpg" },
+  { name: "Yuliana", city: "Denpasar", img1: "Foto4.jpg", img2: "foto4.jpg" },
+  { name: "Lilis", city: "Mojokerto", img1: "Foto5.jpg", img2: "foto5.jpg" },
+  { name: "Sarifa", city: "Madiun", img1: "Foto6.jpg", img2: "foto6.jpg" },
+  { name: "Dewiyanti", city: "Kotabaru", img1: "Foto7.jpg", img2: "foto7.jpg" },
+  { name: "Desi", city: "Kapuas", img1: "Foto8.jpg", img2: "foto8.jpg" }
+];
 
-        const img = document.createElement("img");
-        img.className = "card-img";
-        img.src = item.img;
-        img.alt = "Testimoni " + item.name + " - " + item.city;
-        img.onerror = function () {
-          this.style.display = "none";
-        };
+const listEl = document.getElementById("testimonyList");
+buyers.forEach(item => {
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML = `
+    <div class="left">
+      <img class="thumb" src="${item.img1}" onerror="this.onerror=null;this.src='${item.img2}';" alt="${item.name}">
+      <div class="buyer-name">${item.name}</div>
+    </div>
+    <div class="buyer-city">${item.city}</div>
+  `;
+  listEl.appendChild(card);
+});
 
-        const footer = document.createElement("div");
-        footer.className = "card-footer";
+const salesBadge = document.getElementById("salesBadge");
+const savedSales = localStorage.getItem("cpd_sales_badge");
+if (savedSales) salesBadge.textContent = savedSales;
 
-        const nameEl = document.createElement("span");
-        nameEl.className = "buyer-name";
-        nameEl.textContent = item.name;
+let taps = 0, tapTimer = null;
+const crownBtn = document.getElementById("crownBtn"), adminPanel = document.getElementById("adminPanel"), salesInput = document.getElementById("salesInput");
 
-        const cityEl = document.createElement("span");
-        cityEl.className = "buyer-city";
-        cityEl.textContent = item.city;
-
-        footer.appendChild(nameEl);
-        footer.appendChild(cityEl);
-        card.appendChild(img);
-        card.appendChild(footer);
-        list.appendChild(card);
-      });
+crownBtn.addEventListener("click", () => {
+  taps++;
+  clearTimeout(tapTimer);
+  tapTimer = setTimeout(() => { taps = 0; }, 900);
+  if (taps >= 3) {
+    taps = 0;
+    const pin = prompt("Masukkan PIN Admin:");
+    if (pin === ADMIN_PIN) {
+      salesInput.value = salesBadge.textContent;
+      adminPanel.classList.add("active");
+    } else if (pin !== null) {
+      alert("PIN salah.");
     }
+  }
+});
 
-    let crownTaps = 0;
-    function tapCrown() {
-      crownTaps += 1;
-      if (crownTaps >= 3) {
-        crownTaps = 0;
-        document.getElementById("adminModal").style.display = "flex";
-      }
-    }
+document.getElementById("saveSalesBtn").addEventListener("click", () => {
+  const val = salesInput.value.trim();
+  if (val) {
+    salesBadge.textContent = val;
+    localStorage.setItem("cpd_sales_badge", val);
+  }
+  adminPanel.classList.remove("active");
+});
 
-    function checkPin() {
-      const val = document.getElementById("pinInput").value.trim();
-      if (val === "1234") {
-        document.getElementById("pinStep").style.display = "none";
-        document.getElementById("formStep").style.display = "block";
-      }
-    }
-
-    function saveTestimonial() {
-      const img = document.getElementById("fileInput").value.trim();
-      const name = document.getElementById("nameInput").value.trim();
-      const city = document.getElementById("cityInput").value.trim();
-      if (!img || !name || !city) return;
-      testimonials.unshift({ img, name, city });
-      renderGallery();
-      closeAdmin();
-    }
-
-    function closeAdmin() {
-      document.getElementById("adminModal").style.display = "none";
-      document.getElementById("pinInput").value = "";
-      document.getElementById("fileInput").value = "";
-      document.getElementById("nameInput").value = "";
-      document.getElementById("cityInput").value = "";
-      document.getElementById("pinStep").style.display = "block";
-      document.getElementById("formStep").style.display = "none";
-    }
-
-    renderGallery();
-  </script>
+document.getElementById("closeAdminBtn").addEventListener("click", () => {
+  adminPanel.classList.remove("active");
+});
+</script>
 </body>
 </html>
