@@ -1,205 +1,146 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cream Pemutih Dayak Original</title>
-<style>
-  * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
-  body { background: #0e1014; color: #f3efe6; padding: 12px; min-height: 100vh; }
-  .wrap { max-width: 520px; margin: 0 auto; }
-
-  .header-card {
-    background: linear-gradient(180deg, #1b1e26 0%, #14171d 100%);
-    border: 1px solid #2b303c;
-    border-radius: 18px;
-    padding: 20px 16px 18px;
-    text-align: center;
-    margin-bottom: 12px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-  }
-  .top-tag {
-    display: inline-block;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1.4px;
-    color: #e5b857;
-    background: #272214;
-    border: 1px solid #44381a;
-    padding: 6px 14px;
-    border-radius: 999px;
-    margin-bottom: 12px;
-  }
-  .brand-title {
-    color: #f3c65f;
-    font-size: 20px;
-    font-weight: 700;
-    letter-spacing: 0.3px;
-    line-height: 1.25;
-  }
-  .header-note {
-    color: #b7beca;
-    font-size: 12.5px;
-    margin-top: 7px;
-    line-height: 1.4;
-  }
-  .divider {
-    height: 1px;
-    background: #282d38;
-    margin: 14px 0 12px;
-  }
-  .stats-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    align-items: center;
-  }
-  .stat-box { text-align: center; }
-  .stat-top {
-    font-size: 16px;
-    font-weight: 700;
-    color: #f3c65f;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 5px;
-    line-height: 1.2;
-  }
-  .stars { color: #f3c65f; letter-spacing: 0.5px; font-size: 14px; }
-  .stat-sub { color: #c3c9d4; font-size: 12px; margin-top: 4px; }
-  .bottom-green-bar {
-    margin-top: 12px;
-    padding-top: 11px;
-    border-top: 1px solid #232833;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    flex-wrap: wrap;
-    font-size: 12.5px;
-    font-weight: 700;
-    color: #2e9e5b;
-  }
-  .green-stars { color: #2e9e5b; letter-spacing: 1px; font-size: 13px; }
-
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-  }
-  .card {
-    background: #171a22;
-    border: 1px solid #2b313e;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-  }
-  .thumb {
-    width: 100%;
-    height: 152px;
-    object-fit: cover;
-    object-position: center top;
-    background: #101217;
-    display: block;
-  }
-  .meta {
-    padding: 9px 10px 10px;
-  }
-  .buyer-name {
-    font-size: 14.5px;
-    font-weight: 700;
-    color: #ffffff;
-    line-height: 1.25;
-  }
-  .buyer-city-row {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    margin-top: 4px;
-    font-size: 12px;
-    color: #c8ced8;
-    line-height: 1.2;
-  }
-  .red-pin {
-    font-size: 12px;
-    line-height: 1;
-    flex-shrink: 0;
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimony Pembelian Cream Pemutih Dayak Original</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #121212;
+      color: #e0e0e0;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 16px;
+      width: 100%;
+      max-width: 600px;
+    }
+    h1 {
+      font-size: 1.2rem;
+      color: #d4af37;
+      margin-bottom: 6px;
+    }
+    .stats {
+      font-size: 0.85rem;
+      color: #b0b0b0;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .stars {
+      color: #4caf50;
+      font-weight: bold;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      width: 100%;
+      max-width: 600px;
+    }
+    .card {
+      background-color: #1e1e1e;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #333;
+      display: flex;
+      flex-direction: column;
+    }
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+    .card-info {
+      padding: 8px;
+      text-align: center;
+    }
+    .name {
+      font-weight: bold;
+      font-size: 0.9rem;
+      color: #ffffff;
+    }
+    .city {
+      font-size: 0.8rem;
+      color: #ff5252;
+      margin-top: 2px;
+    }
+  </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="header-card">
-    <div class="top-tag">TESTIMONI PEMBELI RESMI</div>
-    <div class="brand-title">Cream Pemutih Dayak Original</div>
-    <div class="header-note">Kumpulan foto pembeli dengan jar produk asli.</div>
-    <div class="divider"></div>
-    <div class="stats-row">
-      <div class="stat-box">
-        <div class="stat-top"><span>5.0</span><span class="stars">★★★★★</span></div>
-        <div class="stat-sub">Rating Pembeli</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-top">1.500+</div>
-        <div class="stat-sub">Total Pembelian Produk</div>
-      </div>
-    </div>
-    <div class="bottom-green-bar">
-      <span class="green-stars">★★★★★</span>
-      <span>13RB+ pengunjung situs ini</span>
-    </div>
-  </div>
 
-  <div class="grid" id="testimonyGrid"></div>
-</div>
-
-<script>
-const buyers = [
-  { name: "Ambar", city: "Bangkalan", img1: "Foto1.jpg", img2: "foto1.jpg" },
-  { name: "Lenita", city: "Nias", img1: "Foto2.jpg", img2: "foto2.jpg" },
-  { name: "Maharani", city: "Cilacap", img1: "Foto3.jpg", img2: "foto3.jpg" },
-  { name: "Yuliana", city: "Denpasar", img1: "Foto4.jpg", img2: "foto4.jpg" },
-  { name: "Lilis", city: "Mojokerto", img1: "Foto5.jpg", img2: "foto5.jpg" },
-  { name: "Dewiyanti", city: "Kotabaru", img1: "Foto7.jpg", img2: "foto7.jpg" },
-  { name: "Desi", city: "Kapuas", img1: "Foto8.jpg", img2: "foto8.jpg" },
-  { name: "Masna", city: "Payakumbuh", img1: "foto11.jpg", img2: "foto11.jpg" },
-  { name: "Febriyani", city: "Tulungagung", img1: "foto12.jpg", img2: "foto11.jpg" },
-  { name: "Miati", city: "Salatiga", img1: "foto13.jpg", img2: "foto13.jpg" },
-  { name: "Winda", city: "Cilacap", img1: "foto14.jpg", img2: "foto14.jpg" },
-  { name: "Anisa", city: "Cilegon", img1: "foto21.jpg", img2: "foto21.jpg" },
-  { name: "Rini", city: "Palangkaraya", img1: "foto15.jpg", img2: "foto15.jpg" },
-  { name: "Latifa", city: "Tangerang", img1: "foto16.jpg", img2: "foto16.jpg" },
-  { name: "Hamida", city: "Bengkulu", img1: "foto17.jpg", img2: "foto17.jpg" },
-  { name: "Laili", city: "Kediri", img1: "foto18.jpg", img2: "foto18.jpg" },
-  { name: "Pita", city: "Tulungagung", img1: "foto19.jpg", img2: "foto19.jpg" },
-  { name: "Aziza", city: "Kotabaru", img1: "foto20.jpg", img2: "foto20.jpg" },
-  { name: "Yuliani", city: "Tasikmalaya", img1: "foto23.jpg", img2: "foto23.jpg" },
-  { name: "Septi", city: "Depok", img1: "foto22.jpg", img2: "foto22.jpg" },
-  { name: "Anggraini", city: "Sleman", img1: "foto24.jpg", img2: "foto24.jpg" },
-  { name: "Mela", city: "Situbondo", img1: "foto25_2.jpg", img2: "foto25_2.jpg" },
-  { name: "Ratih", city: "Pasuruan", img1: "foto27.jpg", img2: "foto27.jpg" },
-  { name: "Husna", city: "Adan adan", img1: "foto28.jpg", img2: "foto28.jpg" },
-  { name: "Ernawati", city: "Ciamis", img1: "foto29.jpg", img2: "foto29.jpg" },
-  { name: "Ayu", city: "Pare", img1: "foto30.jpg", img2: "foto30.jpg" },
-  { name: "Mitha", city: "Wungu", img1: "foto31.jpg", img2: "foto31.jpg" },
-  { name: "Lutfiah", city: "Mojokerto", img1: "foto32.jpg", img2: "foto32.jpg" },
-  { name: "Alifa", city: "Jambi", img1: "foto33.jpg", img2: "foto33.jpg" },
-  { name: "Syifa", city: "Surakarta", img1: "foto34.jpg", img2: "foto34.jpg" }
-];
-
-const gridEl = document.getElementById("testimonyGrid");
-buyers.forEach(item => {
-  const card = document.createElement("div");
-  card.className = "card";
-  card.innerHTML = `
-    <img class="thumb" src="${item.img1}" onerror="this.onerror=null;this.src='${item.img2}';" alt="${item.name}">
-    <div class="meta">
-      <div class="buyer-name">${item.name}</div>
-      <div class="buyer-city-row"><span class="red-pin">📍</span><span>${item.city}</span></div>
+  <header>
+    <h1>Testimony Pembelian Cream Pemutih Dayak Original</h1>
+    <div class="stats">
+      <span class="stars">★ 5.0</span>
+      <span>•</span>
+      <span>1.500+ Terjual</span>
+      <span>•</span>
+      <span>13RB+ Pengunjung</span>
     </div>
-  `;
-  gridEl.appendChild(card);
-});
-</script>
+  </header>
+
+  <div class="grid" id="buyersGrid"></div>
+
+  <script>
+    const buyers = [
+      { name: "Anisa", city: "Cilegon", img1: "foto1.jpg", img2: "foto1.jpg" },
+      { name: "Rini", city: "Palangkaraya", img1: "foto2.jpg", img2: "foto2.jpg" },
+      { name: "Latifa", city: "Tangerang", img1: "foto3.jpg", img2: "foto3.jpg" },
+      { name: "Hamida", city: "Bengkulu", img1: "foto4.jpg", img2: "foto4.jpg" },
+      { name: "Laili", city: "Kediri", img1: "foto5.jpg", img2: "foto5.jpg" },
+      { name: "Pita", city: "Tulungagung", img1: "foto6.jpg", img2: "foto6.jpg" },
+      { name: "Aziza", city: "Kotabaru", img1: "foto7.jpg", img2: "foto7.jpg" },
+      { name: "Yuliani", city: "Tasikmalaya", img1: "foto8.jpg", img2: "foto8.jpg" },
+      { name: "Septi", city: "Depok", img1: "foto9.jpg", img2: "foto9.jpg" },
+      { name: "Anggraini", city: "Sleman", img1: "foto10.jpg", img2: "foto10.jpg" },
+      { name: "Mela", city: "Situbondo", img1: "foto11.jpg", img2: "foto11.jpg" },
+      { name: "Ratih", city: "Pasuruan", img1: "foto12.jpg", img2: "foto12.jpg" },
+      { name: "Husna", city: "Adan adan", img1: "foto13.jpg", img2: "foto13.jpg" },
+      { name: "Ernawati", city: "Ciamis", img1: "foto14.jpg", img2: "foto14.jpg" },
+      { name: "Ayu", city: "Pare", img1: "foto15.jpg", img2: "foto15.jpg" },
+      { name: "Mitha", city: "Wungu", img1: "foto16.jpg", img2: "foto16.jpg" },
+      { name: "Lutfiah", city: "Mojokerto", img1: "foto17.jpg", img2: "foto17.jpg" },
+      { name: "Alifa", city: "Jambi", img1: "foto18.jpg", img2: "foto18.jpg" },
+      { name: "Syifa", city: "Surakarta", img1: "foto19.jpg", img2: "foto19.jpg" },
+      { name: "Eka", city: "Pariaman", img1: "foto35.jpg", img2: "foto35.jpg" },
+      { name: "Naya", city: "Bontang", img1: "foto36.jpg", img2: "foto36.jpg" },
+      { name: "Nurul", city: "Tarakan", img1: "foto37.jpg", img2: "foto37.jpg" },
+      { name: "Ratna", city: "Malang", img1: "foto38.jpg", img2: "foto38.jpg" },
+      { name: "Elvita", city: "Ponggok", img1: "foto39.jpg", img2: "foto39.jpg" },
+      { name: "Arum", city: "Salatiga", img1: "foto40.jpg", img2: "foto40.jpg" },
+      { name: "Azna", city: "Tanjung Pandan", img1: "foto41.jpg", img2: "foto41.jpg" },
+      { name: "Magdalena", city: "Manado", img1: "foto42.jpg", img2: "foto42.jpg" },
+      { name: "Tita", city: "Ciruas", img1: "foto43.jpg", img2: "foto43.jpg" },
+      { name: "Yulisa", city: "Warunggunung", img1: "foto44.jpg", img2: "foto44.jpg" }
+    ];
+
+    const grid = document.getElementById("buyersGrid");
+    buyers.forEach(buyer => {
+      const card = document.createElement("div");
+      card.className = "card";
+      card.innerHTML = `
+        <img src="${buyer.img1}" alt="${buyer.name}">
+        <div class="card-info">
+          <div class="name">${buyer.name}</div>
+          <div class="city">📍 ${buyer.city}</div>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+  </script>
 </body>
 </html>
