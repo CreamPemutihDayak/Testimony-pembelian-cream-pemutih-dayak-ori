@@ -168,24 +168,24 @@
 
   <script>
     const buyers = [
-      { name: "Eka", city: "Pariaman", img1: "foto1.jpg", img2: "foto1.jpg" },
-      { name: "Naya", city: "Bontang", img1: "foto2.jpg", img2: "foto2.jpg" },
-      { name: "Nurul", city: "Tarakan", img1: "foto3.jpg", img2: "foto3.jpg" },
-      { name: "Ratna", city: "Malang", img1: "foto4.jpg", img2: "foto4.jpg" },
-      { name: "Elvita", city: "Ponggok", img1: "foto5.jpg", img2: "foto5.jpg" },
-      { name: "Arum", city: "Salatiga", img1: "foto6.jpg", img2: "foto6.jpg" },
-      { name: "Azna", city: "Tanjung pandan", img1: "foto7.jpg", img2: "foto7.jpg" },
-      { name: "Magdalena", city: "Manado", img1: "foto8.jpg", img2: "foto8.jpg" },
-      { name: "Tita", city: "Ciruas", img1: "foto9.jpg", img2: "foto9.jpg" },
-      { name: "Yulisa", city: "Warunggunung", img1: "foto10.jpg", img2: "foto10.jpg" },
-      { name: "Martini", city: "Banjarnegara", img1: "foto45.jpg", img2: "foto45.jpg" },
-      { name: "Silvi", city: "Grobogan", img1: "foto47.jpg", img2: "foto47.jpg" },
-      { name: "Elisa", city: "Denpasar", img1: "foto48.jpg", img2: "foto48.jpg" },
-      { name: "Lina", city: "Indramayu", img1: "foto49.jpg", img2: "foto49.jpg" },
-      { name: "Tati", city: "Ponorogo", img1: "foto51.jpg", img2: "foto51.jpg" },
-      { name: "Mama azka", city: "Pati", img1: "foto52.jpg", img2: "foto52.jpg" },
-      { name: "Dwina", city: "Purworejo", img1: "foto53.jpg", img2: "foto53.jpg" },
-      { name: "Diani", city: "Sragen", img1: "foto54.jpg", img2: "foto54.jpg" }
+      { name: "Eka", city: "Pariaman", img: "foto1.jpg" },
+      { name: "Naya", city: "Bontang", img: "foto2.jpg" },
+      { name: "Nurul", city: "Tarakan", img: "foto3.jpg" },
+      { name: "Ratna", city: "Malang", img: "foto4.jpg" },
+      { name: "Elvita", city: "Ponggok", img: "foto5.jpg" },
+      { name: "Arum", city: "Salatiga", img: "foto6.jpg" },
+      { name: "Azna", city: "Tanjung pandan", img: "foto7.jpg" },
+      { name: "Magdalena", city: "Manado", img: "foto8.jpg" },
+      { name: "Tita", city: "Ciruas", img: "foto9.jpg" },
+      { name: "Yulisa", city: "Warunggunung", img: "foto10.jpg" },
+      { name: "Martini", city: "Banjarnegara", img: "foto45.jpg" },
+      { name: "Silvi", city: "Grobogan", img: "foto47.jpg" },
+      { name: "Elisa", city: "Denpasar", img: "foto48.jpg" },
+      { name: "Lina", city: "Indramayu", img: "foto49.jpg" },
+      { name: "Tati", city: "Ponorogo", img: "foto51.jpg" },
+      { name: "Mama azka", city: "Pati", img: "foto52.jpg" },
+      { name: "Dwina", city: "Purworejo", img: "foto53.jpg" },
+      { name: "Diani", city: "Sragen", img: "foto54.jpg" }
     ];
 
     const grid = document.getElementById("grid");
@@ -195,7 +195,11 @@
       card.className = "card";
       card.innerHTML = `
         <div class="img-wrap">
-          <img src="${item.img1}" alt="${item.name} - ${item.city}" loading="lazy" onclick="openLb('${item.img1}')" />
+          <img src="${item.img}"
+               alt="${item.name} - ${item.city}"
+               loading="lazy"
+               onerror="handleImgError(this)"
+               onclick="openLb(this.src)" />
         </div>
         <div class="info">
           <div class="name">${item.name}</div>
@@ -204,6 +208,15 @@
       `;
       grid.appendChild(card);
     });
+
+    function handleImgError(img) {
+      let src = img.getAttribute("src");
+      if (src.endsWith(".jpg")) {
+        img.src = src.replace(".jpg", ".JPG");
+      } else if (src.startsWith("foto")) {
+        img.src = src.replace("foto", "Foto").replace(".JPG", ".jpg");
+      }
+    }
 
     function openLb(src) {
       document.getElementById("lbImg").src = src;
