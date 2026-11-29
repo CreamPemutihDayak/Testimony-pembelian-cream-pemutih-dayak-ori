@@ -1,220 +1,252 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cream Pemutih Dayak Original</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testimoni Pembelian Cream Pemutih Dayak Original</title>
   <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181c23;
+      --card-border: #2b313d;
+      --gold: #e0b354;
+      --gold-soft: rgba(224, 179, 84, 0.14);
+      --text: #f3f4f6;
+      --muted: #a1a8b3;
+      --star: #22c55e;
+      --pin: #ef4444;
+    }
+
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
+
     body {
-      font-family: Arial, Helvetica, sans-serif;
-      background-color: #101014;
-      color: #f1efe6;
-      padding: 12px;
-      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+      padding: 20px 14px 48px;
     }
-    .wrap {
-      max-width: 520px;
+
+    .container {
+      max-width: 960px;
       margin: 0 auto;
     }
-    .header-card {
-      background: linear-gradient(180deg, #1b1a20 0%, #13171d 100%);
-      border: 1px solid #2b303c;
+
+    header {
+      text-align: center;
+      background: linear-gradient(180deg, #1d222b 0%, #14181f 100%);
+      border: 1px solid var(--card-border);
       border-radius: 16px;
-      padding: 16px 14px;
-      text-align: center;
-      margin-bottom: 12px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      padding: 24px 18px;
+      margin-bottom: 20px;
     }
-    .top-tag {
-      display: inline-block;
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 1.2px;
-      color: #e5b857;
-      background: #272214;
-      border: 1px solid #44381a;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 8px;
+
+    header h1 {
+      color: var(--gold);
+      font-size: clamp(1.35rem, 4vw, 2rem);
+      letter-spacing: 0.4px;
+      margin-bottom: 6px;
     }
-    .brand-title {
-      color: #f3c65f;
-      font-size: 18px;
-      font-weight: 700;
-      line-height: 1.25;
+
+    header p {
+      color: var(--muted);
+      font-size: 0.95rem;
     }
-    .header-note {
-      color: #b7beca;
-      font-size: 12px;
-      margin-top: 6px;
-      line-height: 1.35;
-    }
-    .divider {
-      height: 1px;
-      background: #282d38;
-      margin: 12px 0 10px;
-    }
-    .stats-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-      align-items: center;
-    }
-    .stat-box {
-      text-align: center;
-    }
-    .stat-top {
-      font-size: 14px;
-      font-weight: 700;
-      color: #f3c65f;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      line-height: 1.2;
-    }
-    .stars {
-      color: #2ea95b;
-      letter-spacing: 0.5px;
-      font-size: 12.5px;
-    }
-    .stat-sub {
-      color: #c3c9d4;
-      font-size: 11px;
-      margin-top: 3px;
-    }
-    .bottom-green-bar {
-      margin-top: 10px;
-      padding-top: 9px;
-      border-top: 1px solid #232833;
+
+    .summary-row {
       display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
       flex-wrap: wrap;
-      font-size: 11.5px;
-      font-weight: 700;
-      color: #2ea95b;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 14px;
     }
+
+    .badge {
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(224, 179, 84, 0.35);
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .stars {
+      color: var(--star);
+      letter-spacing: 1px;
+    }
+
     .grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-      width: 100%;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 16px;
     }
+
     .card {
-      background-color: #17181d;
-      border-radius: 10px;
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
       overflow: hidden;
-      border: 1px solid #282c36;
       display: flex;
       flex-direction: column;
     }
-    .card img {
+
+    .photo-box {
       width: 100%;
-      aspect-ratio: 3 / 3.4;
+      aspect-ratio: 3 / 4;
+      background: #111419;
+      overflow: hidden;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
       object-fit: cover;
       display: block;
+      cursor: pointer;
     }
-    .card-info {
-      padding: 7px 6px;
-      text-align: center;
+
+    .card-body {
+      padding: 14px 16px;
     }
-    .name {
+
+    .buyer-name {
+      font-size: 1.05rem;
       font-weight: 700;
-      font-size: 13px;
-      color: #ffffff;
+      color: var(--text);
     }
-    .city {
-      font-size: 11.5px;
-      color: #ff5252;
-      margin-top: 2px;
+
+    .buyer-city {
+      font-size: 0.9rem;
+      color: var(--gold);
+      margin-top: 3px;
+    }
+
+    .pin {
+      color: var(--pin);
+    }
+
+    .verified {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.78rem;
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 999;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 90vh;
+      border-radius: 12px;
+      border: 1px solid var(--gold);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="header-card">
-      <div class="top-tag">TESTIMONI PEMBELI ASLI</div>
-      <div class="brand-title">Cream Pemutih Dayak Original</div>
-      <div class="header-note">Dokumentasi pembelian &amp; testimoni pelanggan</div>
-      <div class="divider"></div>
-      <div class="stats-row">
-        <div class="stat-box">
-          <div class="stat-top">
-            <span>5.0</span>
-            <span class="stars">★★★★★</span>
-          </div>
-          <div class="stat-sub">Rating pembeli</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-top">1.500+</div>
-          <div class="stat-sub">Total pembelian</div>
-        </div>
+  <div class="container">
+    <header>
+      <h1>CREAM PEMUTIH DAYAK ORIGINAL</h1>
+      <p>Dokumentasi Pembelian &amp; Testimoni Pelanggan</p>
+      <div class="summary-row">
+        <span class="badge"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0</span>
+        <span class="badge">1.500+ Pembelian</span>
+        <span class="badge">13RB+ Pengunjung</span>
+        <span class="badge" id="totalCount">Memuat...</span>
       </div>
-      <div class="bottom-green-bar">
-        <span>★ 5.0</span>
-        <span>•</span>
-        <span>1.500+ Pembelian</span>
-        <span>•</span>
-        <span>13RB+ Pengunjung</span>
-      </div>
-    </div>
+    </header>
 
-    <div class="grid" id="buyersGrid"></div>
+    <main class="grid" id="buyersGrid"></main>
+
+    <footer>
+      Cream Pemutih Dayak Original &bull; Testimoni Pembelian Pelanggan
+    </footer>
+  </div>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="Preview Testimoni" />
   </div>
 
   <script>
     const buyers = [
-      { name: "Anisa", city: "Cilegon", img1: "Foto1.jpg", img2: "Foto1.jpg" },
-      { name: "Rini", city: "Palangkaraya", img1: "Foto2.jpg", img2: "Foto2.jpg" },
-      { name: "Latifa", city: "Tangerang", img1: "Foto3.jpg", img2: "Foto3.jpg" },
-      { name: "Hamida", city: "Bengkulu", img1: "Foto4.jpg", img2: "Foto4.jpg" },
-      { name: "Laili", city: "Kediri", img1: "Foto5.jpg", img2: "Foto5.jpg" },
-      { name: "Pita", city: "Tulungagung", img1: "Foto6.jpg", img2: "Foto6.jpg" },
-      { name: "Aziza", city: "Kotabaru", img1: "Foto7.jpg", img2: "Foto7.jpg" },
-      { name: "Yuliani", city: "Tasikmalaya", img1: "Foto8.jpg", img2: "Foto8.jpg" },
-      { name: "Septi", city: "Depok", img1: "Foto9.jpg", img2: "Foto9.jpg" },
-      { name: "Anggraini", city: "Sleman", img1: "Foto10.jpg", img2: "Foto10.jpg" },
-      { name: "Mela", city: "Situbondo", img1: "foto11.jpg", img2: "foto11.jpg" },
-      { name: "Ratih", city: "Pasuruan", img1: "foto12.jpg", img2: "foto12.jpg" },
-      { name: "Husna", city: "Adan adan", img1: "foto13.jpg", img2: "foto13.jpg" },
-      { name: "Ernawati", city: "Ciamis", img1: "foto14.jpg", img2: "foto14.jpg" },
-      { name: "Ayu", city: "Pare", img1: "foto15.jpg", img2: "foto15.jpg" },
-      { name: "Mitha", city: "Wungu", img1: "foto16.jpg", img2: "foto16.jpg" },
-      { name: "Lutfiah", city: "Mojokerto", img1: "foto17.jpg", img2: "foto17.jpg" },
-      { name: "Alifa", city: "Jambi", img1: "foto18.jpg", img2: "foto18.jpg" },
-      { name: "Syifa", city: "Surakarta", img1: "foto19.jpg", img2: "foto19.jpg" },
-      { name: "Eka", city: "Pariaman", img1: "foto35.jpg", img2: "foto35.jpg" },
-      { name: "Naya", city: "Bontang", img1: "foto36.jpg", img2: "foto36.jpg" },
-      { name: "Nurul", city: "Tarakan", img1: "foto37.jpg", img2: "foto37.jpg" },
-      { name: "Ratna", city: "Malang", img1: "foto38.jpg", img2: "foto38.jpg" },
-      { name: "Elvita", city: "Ponggok", img1: "foto39.jpg", img2: "foto39.jpg" },
-      { name: "Arum", city: "Salatiga", img1: "foto40.jpg", img2: "foto40.jpg" },
-      { name: "Azna", city: "Tanjung Pandan", img1: "foto41.jpg", img2: "foto41.jpg" },
-      { name: "Magdalena", city: "Manado", img1: "foto42.jpg", img2: "foto42.jpg" },
-      { name: "Tita", city: "Ciruas", img1: "foto43.jpg", img2: "foto43.jpg" },
-      { name: "Yulisa", city: "Warunggunung", img1: "foto44.jpg", img2: "foto44.jpg" }
+      { name: "Eka", city: "Pariaman", img1: "Foto1.jpg", img2: "Foto1.jpg" },
+      { name: "Naya", city: "Bontang", img1: "foto2.jpg", img2: "foto2.jpg" },
+      { name: "Nurul", city: "Tarakan", img1: "foto3.jpg", img2: "foto3.jpg" },
+      { name: "Ratna", city: "Malang", img1: "foto4.jpg", img2: "foto4.jpg" },
+      { name: "Elvita", city: "Ponggok", img1: "foto5.jpg", img2: "foto5.jpg" },
+      { name: "Arum", city: "Salatiga", img1: "foto6.jpg", img2: "foto6.jpg" },
+      { name: "Azna", city: "Tanjung pandan", img1: "foto7.jpg", img2: "foto7.jpg" },
+      { name: "Magdalena", city: "Manado", img1: "foto8.jpg", img2: "foto8.jpg" },
+      { name: "Tita", city: "Ciruas", img1: "foto9.jpg", img2: "foto9.jpg" },
+      { name: "Yulisa", city: "Warunggunung", img1: "foto10.jpg", img2: "foto10.jpg" },
+      { name: "Martini", city: "Banjarnegara", img1: "foto45.jpg", img2: "foto45.jpg" },
+      { name: "Silvi", city: "Grobogan", img1: "foto47.jpg", img2: "foto47.jpg" },
+      { name: "Elisa", city: "Denpasar", img1: "foto48.jpg", img2: "foto48.jpg" },
+      { name: "Lina", city: "Indramayu", img1: "foto49.jpg", img2: "foto49.jpg" },
+      { name: "Tati", city: "Ponorogo", img1: "foto51.jpg", img2: "foto51.jpg" },
+      { name: "Mama azka", city: "Pati", img1: "foto52.jpg", img2: "foto52.jpg" },
+      { name: "Dwina", city: "Purworejo", img1: "foto53.jpg", img2: "foto53.jpg" },
+      { name: "Diani", city: "Sragen", img1: "foto54.jpg", img2: "foto54.jpg" }
     ];
 
     const grid = document.getElementById("buyersGrid");
-    buyers.forEach(buyer => {
-      const card = document.createElement("div");
+    const totalCount = document.getElementById("totalCount");
+
+    totalCount.textContent = `${buyers.length} Testimoni Tampil`;
+
+    buyers.forEach((item) => {
+      const card = document.createElement("article");
       card.className = "card";
       card.innerHTML = `
-        <img src="${buyer.img1}" alt="${buyer.name}">
-        <div class="card-info">
-          <div class="name">${buyer.name}</div>
-          <div class="city">📍 ${buyer.city}</div>
+        <div class="photo-box">
+          <img src="${item.img1}" alt="Testimoni ${item.name} - ${item.city}" loading="lazy" onclick="openLightbox('${item.img1}')" />
+        </div>
+        <div class="card-body">
+          <div class="buyer-name">${item.name}</div>
+          <div class="buyer-city"><span class="pin">&#128205;</span> ${item.city}</div>
+          <div class="verified">Pembelian Terverifikasi</div>
         </div>
       `;
       grid.appendChild(card);
     });
+
+    function openLightbox(src) {
+      const lb = document.getElementById("lightbox");
+      const img = document.getElementById("lightboxImg");
+      img.src = src;
+      lb.classList.add("active");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("active");
+    }
   </script>
 </body>
 </html>
