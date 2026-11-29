@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Testimoni Pembelian Cream Pemutih Dayak Original</title>
+  <title>Testimoni Pembeli Resmi - Cream Pemutih Dayak Original</title>
   <style>
     * {
       box-sizing: border-box;
@@ -12,7 +12,7 @@
     }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: #121212;
+      background-color: #111317;
       color: #ffffff;
       padding: 12px;
       display: flex;
@@ -20,31 +20,45 @@
       align-items: center;
     }
     header {
+      background-color: #1b1e24;
+      border: 1px solid #2b303a;
+      border-radius: 14px;
+      padding: 16px 14px;
       text-align: center;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       width: 100%;
       max-width: 600px;
     }
+    .badge {
+      display: inline-block;
+      background-color: #2b2619;
+      color: #e6b84c;
+      border: 1px solid #5c491e;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
     h1 {
-      font-size: 1.15rem;
+      font-size: 1.25rem;
       font-weight: 700;
       color: #ffffff;
       margin-bottom: 8px;
       line-height: 1.3;
     }
+    .stars {
+      color: #f5b921;
+      font-size: 1rem;
+      letter-spacing: 2px;
+      margin-bottom: 6px;
+    }
     .stats {
-      font-size: 0.9rem;
-      font-weight: 600;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 4px;
-    }
-    .yellow-text {
-      color: #ffcc00;
-    }
-    .green-text {
-      color: #25d366;
+      font-size: 0.88rem;
+      color: #d6dbe3;
+      font-weight: 500;
     }
     .gallery {
       display: grid;
@@ -54,10 +68,10 @@
       max-width: 600px;
     }
     .card {
-      background-color: #1e1e1e;
-      border-radius: 8px;
+      background-color: #1b1e24;
+      border-radius: 12px;
       overflow: hidden;
-      border: 1px solid #333;
+      border: 1px solid #2b303a;
       display: flex;
       flex-direction: column;
     }
@@ -66,31 +80,38 @@
       aspect-ratio: 3 / 4;
       object-fit: cover;
       display: block;
-      background-color: #2a2a2a;
+      background-color: #252932;
     }
     .card-info {
-      padding: 8px;
-      font-size: 0.82rem;
+      padding: 10px 8px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+    }
+    .buyer-name {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    .buyer-city {
+      font-size: 0.8rem;
+      color: #c8cfd8;
       display: flex;
       align-items: center;
+      justify-content: center;
       gap: 4px;
-      color: #e0e0e0;
-      font-weight: 500;
-    }
-    .location-icon {
-      color: #ff4d4d;
-      font-size: 0.85rem;
     }
   </style>
 </head>
 <body>
 
   <header>
-    <h1>Testimoni Pembelian Cream Pemutih Dayak Original</h1>
-    <div class="stats">
-      <span class="yellow-text">⭐ 5.0 | 15.000+ Terjual</span>
-      <span class="green-text">👁️ 13.000+ Pengunjung</span>
-    </div>
+    <div class="badge">TESTIMONI PEMBELI RESMI</div>
+    <h1>Cream Pemutih Dayak Original</h1>
+    <div class="stars">★★★★★</div>
+    <div class="stats">15.000+ Pembelian • 13.000 Pengunjung Situs</div>
   </header>
 
   <main class="gallery" id="galleryContainer"></main>
@@ -102,8 +123,8 @@
       { src: 'foto3.jpg', name: 'Anisa', city: 'Bandung' },
       { src: 'foto4.jpg', name: 'Rina', city: 'Medan' },
       { src: 'foto5.jpg', name: 'Maya', city: 'Makassar' },
-      { src: 'foto6.jpg', name: 'Budi', city: 'Palembang' },
-      { src: 'foto7.jpg', name: 'Agus', city: 'Denpasar' },
+      { src: 'foto6.jpg', name: 'Indah', city: 'Palembang' },
+      { src: 'foto7.jpg', name: 'Putri', city: 'Denpasar' },
       { src: 'foto8.jpg', name: 'Lia', city: 'Yogyakarta' },
       { src: 'foto9.jpg', name: 'Nita', city: 'Malang' },
       { src: 'foto10.jpg', name: 'Dian', city: 'Solo' },
@@ -171,8 +192,8 @@
       card.innerHTML = `
         <img src="${item.src}" alt="Testimoni ${item.name}" loading="lazy">
         <div class="card-info">
-          <span class="location-icon">📍</span>
-          <span>${item.name} (${item.city})</span>
+          <div class="buyer-name">${item.name}</div>
+          <div class="buyer-city"><span>📍</span><span>${item.city}</span></div>
         </div>
       `;
       container.appendChild(card);
