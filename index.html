@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Testimony Pembelian Cream Pemutih Dayak Original</title>
+  <title>Cream Pemutih Dayak Original</title>
   <style>
     * {
       box-sizing: border-box;
@@ -11,17 +11,13 @@
       padding: 0;
     }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
       background-color: #101014;
       color: #f1efe6;
       padding: 12px;
       min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
     }
     .wrap {
-      width: 100%;
       max-width: 520px;
       margin: 0 auto;
     }
@@ -29,42 +25,81 @@
       background: linear-gradient(180deg, #1b1a20 0%, #13171d 100%);
       border: 1px solid #2b303c;
       border-radius: 16px;
-      padding: 18px 16px;
+      padding: 16px 14px;
       text-align: center;
       margin-bottom: 12px;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
     }
     .top-tag {
       display: inline-block;
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
       letter-spacing: 1.2px;
       color: #e5b857;
       background: #272214;
       border: 1px solid #44381a;
-      padding: 5px 12px;
+      padding: 4px 12px;
       border-radius: 999px;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
     .brand-title {
       color: #f3c65f;
-      font-size: 19px;
+      font-size: 18px;
       font-weight: 700;
       line-height: 1.25;
     }
+    .header-note {
+      color: #b7beca;
+      font-size: 12px;
+      margin-top: 6px;
+      line-height: 1.35;
+    }
+    .divider {
+      height: 1px;
+      background: #282d38;
+      margin: 12px 0 10px;
+    }
     .stats-row {
-      margin-top: 10px;
-      font-size: 13px;
-      color: #c3c9d4;
-      display: flex;
-      justify-content: center;
-      align-items: center;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       gap: 8px;
-      flex-wrap: wrap;
+      align-items: center;
+    }
+    .stat-box {
+      text-align: center;
+    }
+    .stat-top {
+      font-size: 14px;
+      font-weight: 700;
+      color: #f3c65f;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      line-height: 1.2;
     }
     .stars {
       color: #2ea95b;
+      letter-spacing: 0.5px;
+      font-size: 12.5px;
+    }
+    .stat-sub {
+      color: #c3c9d4;
+      font-size: 11px;
+      margin-top: 3px;
+    }
+    .bottom-green-bar {
+      margin-top: 10px;
+      padding-top: 9px;
+      border-top: 1px solid #232833;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
       font-weight: 700;
+      color: #2ea95b;
     }
     .grid {
       display: grid;
@@ -74,7 +109,7 @@
     }
     .card {
       background-color: #17181d;
-      border-radius: 12px;
+      border-radius: 10px;
       overflow: hidden;
       border: 1px solid #282c36;
       display: flex;
@@ -82,21 +117,21 @@
     }
     .card img {
       width: 100%;
-      height: auto;
-      display: block;
+      aspect-ratio: 3 / 3.4;
       object-fit: cover;
+      display: block;
     }
     .card-info {
-      padding: 8px;
+      padding: 7px 6px;
       text-align: center;
     }
     .name {
       font-weight: 700;
-      font-size: 14px;
+      font-size: 13px;
       color: #ffffff;
     }
     .city {
-      font-size: 12.5px;
+      font-size: 11.5px;
       color: #ff5252;
       margin-top: 2px;
     }
@@ -105,12 +140,27 @@
 <body>
   <div class="wrap">
     <div class="header-card">
-      <div class="top-tag">TESTIMONI PEMBELI RESMI</div>
+      <div class="top-tag">TESTIMONI PEMBELI ASLI</div>
       <div class="brand-title">Cream Pemutih Dayak Original</div>
+      <div class="header-note">Dokumentasi pembelian &amp; testimoni pelanggan</div>
+      <div class="divider"></div>
       <div class="stats-row">
-        <span class="stars">★★★★★ 5.0</span>
+        <div class="stat-box">
+          <div class="stat-top">
+            <span>5.0</span>
+            <span class="stars">★★★★★</span>
+          </div>
+          <div class="stat-sub">Rating pembeli</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-top">1.500+</div>
+          <div class="stat-sub">Total pembelian</div>
+        </div>
+      </div>
+      <div class="bottom-green-bar">
+        <span>★ 5.0</span>
         <span>•</span>
-        <span>1.500+ Terjual</span>
+        <span>1.500+ Pembelian</span>
         <span>•</span>
         <span>13RB+ Pengunjung</span>
       </div>
