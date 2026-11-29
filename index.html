@@ -1,224 +1,205 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Testimoni Pembeli Resmi - Cream Pemutih Dayak Original</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: #111317;
-      color: #ffffff;
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-    header {
-      background-color: #1b1e24;
-      border: 1px solid #2b303a;
-      border-radius: 14px;
-      padding: 16px 14px;
-      text-align: center;
-      margin-bottom: 14px;
-      width: 100%;
-      max-width: 600px;
-    }
-    .badge {
-      display: inline-block;
-      background-color: #2b2619;
-      color: #e6b84c;
-      border: 1px solid #5c491e;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.6px;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-      text-transform: uppercase;
-    }
-    h1 {
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: #ffffff;
-      margin-bottom: 8px;
-      line-height: 1.3;
-    }
-    .stars {
-      color: #f5b921;
-      font-size: 1rem;
-      letter-spacing: 2px;
-      margin-bottom: 6px;
-    }
-    .stats {
-      font-size: 0.88rem;
-      color: #d6dbe3;
-      font-weight: 500;
-    }
-    .gallery {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-      width: 100%;
-      max-width: 600px;
-    }
-    .card {
-      background-color: #1b1e24;
-      border-radius: 12px;
-      overflow: hidden;
-      border: 1px solid #2b303a;
-      display: flex;
-      flex-direction: column;
-    }
-    .card img {
-      width: 100%;
-      aspect-ratio: 3 / 4;
-      object-fit: cover;
-      display: block;
-      background-color: #252932;
-    }
-    .card-info {
-      padding: 10px 8px;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 3px;
-    }
-    .buyer-name {
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: #ffffff;
-    }
-    .buyer-city {
-      font-size: 0.8rem;
-      color: #c8cfd8;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testimoni Pembeli Resmi - Cream Pemutih Dayak Original</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #140f0c;
+    color: #fff6e5;
+  }
+  header {
+    text-align: center;
+    padding: 24px 16px;
+    background: #231812;
+    border-bottom: 2px solid #d4af37;
+  }
+  header h1 {
+    margin: 0 0 8px 0;
+    font-size: 22px;
+    color: #ffd76a;
+  }
+  .stats {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: bold;
+  }
+  .stat-kuning {
+    color: #ffd700;
+  }
+  .stat-hijau {
+    color: #4ade80;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    padding: 16px;
+    max-width: 900px;
+    margin: auto;
+  }
+  .card {
+    background: #221712;
+    border: 1px solid #5c4328;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+  }
+  .card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+    background: #2e2018;
+  }
+  .info {
+    padding: 10px 8px;
+  }
+  .nama {
+    font-weight: bold;
+    font-size: 15px;
+    color: #fff6e5;
+  }
+  .kota {
+    font-size: 13px;
+    color: #e6c478;
+    margin-top: 3px;
+  }
+</style>
 </head>
 <body>
 
-  <header>
-    <div class="badge">TESTIMONI PEMBELI RESMI</div>
-    <h1>Cream Pemutih Dayak Original</h1>
-    <div class="stars">★★★★★</div>
-    <div class="stats">15.000+ Pembelian • 13.000 Pengunjung Situs</div>
-  </header>
+<header>
+  <h1>Testimoni Pembeli Cream Pemutih Dayak Original</h1>
+  <div class="stats">
+    <span class="stat-kuning">★★★★★ 4.9</span>
+    <span class="stat-kuning">15.000+ Pembelian</span>
+  </div>
+  <div class="stats" style="margin-top: 6px;">
+    <span class="stat-hijau">13.000+ Pengunjung Situs</span>
+  </div>
+</header>
 
-  <main class="gallery" id="galleryContainer"></main>
+<div class="grid" id="testimoniGrid"></div>
 
-  <script>
-    const dataTestimoni = [
-      { src: 'foto1.jpg', name: 'Ratna Sari', city: 'Ponorogo' },
-      { src: 'foto2.jpg', name: 'Nadia Putri', city: 'Sumenep' },
-      { src: 'foto3.jpg', name: 'Wulan Lestari', city: 'Bojonegoro' },
-      { src: 'foto4.jpg', name: 'Dina Anggraini', city: 'Sleman' },
-      { src: 'foto5.jpg', name: 'Siti Rahma', city: 'Ngawi' },
-      { src: 'foto6.jpg', name: 'Melani Kartika', city: 'Banjarmasin' },
-      { src: 'foto7.jpg', name: 'Yuni Astuti', city: 'Samarinda' },
-      { src: 'foto8.jpg', name: 'Fitriani Hidayah', city: 'Pontianak' },
-      { src: 'foto9.jpg', name: 'Riska Amelia', city: 'Palangka Raya' },
-      { src: 'foto10.jpg', name: 'Dewi Kusuma', city: 'Balikpapan' },
-      { src: 'foto11.jpg', name: 'Rahmawati', city: 'Banda Aceh' },
-      { src: 'foto12.jpg', name: 'Kartika', city: 'Medan' },
-      { src: 'foto13.jpg', name: 'Farida', city: 'Pematangsiantar' },
-      { src: 'foto14.jpg', name: 'Melati', city: 'Padang' },
-      { src: 'foto15.jpg', name: 'Halimah', city: 'Bukittinggi' },
-      { src: 'foto16.jpg', name: 'Kusuma', city: 'Pekanbaru' },
-      { src: 'foto17.jpg', name: 'Zahra', city: 'Dumai' },
-      { src: 'foto18.jpg', name: 'Nabila', city: 'Batam' },
-      { src: 'foto19.jpg', name: 'Oktavia', city: 'Tanjungpinang' },
-      { src: 'foto20.jpg', name: 'Yuliana', city: 'Jambi' },
-      { src: 'foto21.jpg', name: 'Hafsah', city: 'Palembang' },
-      { src: 'foto22.jpg', name: 'Safira', city: 'Lubuklinggau' },
-      { src: 'foto23.jpg', name: 'Tiara', city: 'Pangkalpinang' },
-      { src: 'foto24.jpg', name: 'Kamila', city: 'Bengkulu' },
-      { src: 'foto25.jpg', name: 'Nadia', city: 'Bandar Lampung' },
-      { src: 'foto26.jpg', name: 'Rosita', city: 'Serang' },
-      { src: 'foto27.jpg', name: 'Vina', city: 'Tangerang Selatan' },
-      { src: 'foto28.jpg', name: 'Salma', city: 'Jakarta Selatan' },
-      { src: 'foto29.jpg', name: 'Kholifah', city: 'Bekasi' },
-      { src: 'foto30.jpg', name: 'Marisa', city: 'Bogor' },
-      { src: 'foto31.jpg', name: 'Astuti', city: 'Cirebon' },
-      { src: 'foto32.jpg', name: 'Hani', city: 'Tegal' },
-      { src: 'foto33.jpg', name: 'Qonita', city: 'Pekalongan' },
-      { src: 'foto34.jpg', name: 'Citra', city: 'Purwokerto' },
-      { src: 'foto35.jpg', name: 'Laras', city: 'Magelang' },
-      { src: 'foto36.jpg', name: 'Rahma', city: 'Kediri' },
-      { src: 'foto37.jpg', name: 'Dianita', city: 'Madiun' },
-      { src: 'foto38.jpg', name: 'Fauziah', city: 'Pontianak' },
-      { src: 'foto39.jpg', name: 'Chintya', city: 'Singkawang' },
-      { src: 'foto40.jpg', name: 'Bella', city: 'Palangka Raya' },
-      { src: 'foto41.jpg', name: 'Widiya', city: 'Banjarmasin' },
-      { src: 'foto42.jpg', name: 'Salsabila', city: 'Banjarbaru' },
-      { src: 'foto43.jpg', name: 'Meilani', city: 'Samarinda' },
-      { src: 'foto44.jpg', name: 'Kharisma', city: 'Balikpapan' },
-      { src: 'foto45.jpg', name: 'Nurlaila', city: 'Gorontalo' },
-      { src: 'foto46.jpg', name: 'Tika', city: 'Palu' },
-      { src: 'foto47.jpg', name: 'Virna', city: 'Kendari' },
-      { src: 'foto48.jpg', name: 'Zaskia', city: 'Makassar' },
-      { src: 'foto49.jpg', name: 'Amalia', city: 'Mataram' },
-      { src: 'foto50.jpg', name: 'Dara', city: 'Kupang' },
-      { src: 'foto51.jpg', name: 'Wardah', city: 'Desa Sukamaju' },
-      { src: 'foto52.jpg', name: 'Yanti', city: 'Desa Karanganyar' },
-      { src: 'foto53.jpg', name: 'Puji', city: 'Desa Sumberjo' },
-      { src: 'foto54.jpg', name: 'Komalasari', city: 'Desa Mekarjaya' },
-      { src: 'foto55.jpg', name: 'Herlina', city: 'Desa Sidomulyo' },
-      { src: 'foto56.jpg', name: 'Selia', city: 'Desa Tanjung Harapan' },
-      { src: 'foto57.jpg', name: 'Fani', city: 'Desa Wonoasri' },
-      { src: 'foto58.jpg', name: 'Elok', city: 'Desa Kebonagung' },
-      { src: 'foto59.jpg', name: 'Belinda', city: 'Desa Pasir Putih' },
-      { src: 'foto60.jpg', name: 'Aliyah', city: 'Desa Kalibaru' },
-      { src: 'foto61.jpg', name: 'Sakinah', city: 'Desa Tambakrejo' },
-      { src: 'foto62.jpg', name: 'Pratiwi', city: 'Desa Bangunharjo' },
-      { src: 'foto63.jpg', name: 'Ocha', city: 'Desa Rantau Panjang' },
-      { src: 'foto64.jpg', name: 'Murni', city: 'Desa Sungai Raya' },
-      { src: 'foto65.jpg', name: 'Latifah', city: 'Desa Sukaresmi' },
-      { src: 'foto66.jpg', name: 'Kartini', city: 'Desa Kedungrejo' },
-      { src: 'foto67.jpg', name: 'Jannah', city: 'Desa Cempaka Putih' },
-      { src: 'foto68.jpg', name: 'Intan', city: 'Desa Bumiayu' },
-      { src: 'foto69.jpg', name: 'Ghea', city: 'Desa Selorejo' },
-      { src: 'foto70.jpg', name: 'Febriani', city: 'Desa Jatiwangi' },
-      { src: 'foto71.jpg', name: 'Elsa', city: 'Desa Margorejo' },
-      { src: 'foto72.jpg', name: 'Darmawati', city: 'Desa Tulungrejo' },
-      { src: 'foto73.jpg', name: 'Bunga', city: 'Desa Kertajaya' },
-      { src: 'foto74.jpg', name: 'Adelia', city: 'Desa Sukaasih' },
-      { src: 'foto75.jpg', name: 'Wulan', city: 'Tarakan' },
-      { src: 'foto76.jpg', name: 'Siti', city: 'Banjarmasin' },
-      { src: 'foto77.jpg', name: 'Nadia', city: 'Sambas' },
-      { src: 'foto78.jpg', name: 'Kiki', city: 'Lubuklinggau' },
-      { src: 'foto79.jpg', name: 'Riska', city: 'Pekalongan' },
-      { src: 'foto80.jpg', name: 'Gita', city: 'Serang' },
-      { src: 'foto81.jpg', name: 'Yanti', city: 'Kendari' },
-      { src: 'foto82.jpg', name: 'Feni', city: 'Pangkalpinang' },
-      { src: 'foto83.jpg', name: 'Melani', city: 'Probolinggo' },
-      { src: 'foto84.jpg', name: 'Citra', city: 'Magelang' }
-    ];
+<script>
+const dataTestimoni = [
+  { nama: "Ratna Sari", kota: "Ponorogo", foto: "foto1.jpg" },
+  { nama: "Nadia Putri", kota: "Sumenep", foto: "foto2.jpg" },
+  { nama: "Wulan Lestari", kota: "Bojonegoro", foto: "foto3.jpg" },
+  { nama: "Dina Anggraini", kota: "Sleman", foto: "foto4.jpg" },
+  { nama: "Siti Rahma", kota: "Ngawi", foto: "foto5.jpg" },
+  { nama: "Melani Kartika", kota: "Banjarmasin", foto: "foto6.jpg" },
+  { nama: "Yuni Astuti", kota: "Samarinda", foto: "foto7.jpg" },
+  { nama: "Fitriani Hidayah", kota: "Pontianak", foto: "foto8.jpg" },
+  { nama: "Riska Amelia", kota: "Palangka Raya", foto: "foto9.jpg" },
+  { nama: "Dewi Kusuma", kota: "Balikpapan", foto: "foto10.jpg" },
 
-    const container = document.getElementById('galleryContainer');
+  { nama: "Anisa", kota: "Cilegon", foto: "foto11.jpg" },
+  { nama: "Rini", kota: "Palangkaraya", foto: "foto12.jpg" },
+  { nama: "Latifa", kota: "Tangerang", foto: "foto13.jpg" },
+  { nama: "Hamida", kota: "Bengkulu", foto: "foto14.jpg" },
+  { nama: "Laili", kota: "Kediri", foto: "foto15.jpg" },
+  { nama: "Pita", kota: "Tulungagung", foto: "foto16.jpg" },
+  { nama: "Aziza", kota: "Kotabaru", foto: "foto17.jpg" },
+  { nama: "Yuliani", kota: "Tasikmalaya", foto: "foto18.jpg" },
+  { nama: "Septi", kota: "Depok", foto: "foto19.jpg" },
+  { nama: "Anggraini", kota: "Sleman", foto: "foto20.jpg" },
+  { nama: "Mela", kota: "Situbondo", foto: "foto21.jpg" },
+  { nama: "Ratih", kota: "Pasuruan", foto: "foto22.jpg" },
+  { nama: "Husna", kota: "Adan adan", foto: "foto23.jpg" },
+  { nama: "Ernawati", kota: "Ciamis", foto: "foto24.jpg" },
+  { nama: "Ayu", kota: "Pare", foto: "foto25.jpg" },
+  { nama: "Mitha", kota: "Wungu", foto: "foto26.jpg" },
+  { nama: "Lutfiah", kota: "Mojokerto", foto: "foto27.jpg" },
+  { nama: "Alifa", kota: "Jambi", foto: "foto28.jpg" },
+  { nama: "Syifa", kota: "Surakarta", foto: "foto29.jpg" },
+  { nama: "Martini", kota: "Banjarnegara", foto: "foto30.jpg" },
+  { nama: "Silvi", kota: "Grobogan", foto: "foto31.jpg" },
+  { nama: "Elisa", kota: "Denpasar", foto: "foto32.jpg" },
+  { nama: "Lina", kota: "Indramayu", foto: "foto33.jpg" },
+  { nama: "Tati", kota: "Ponorogo", foto: "foto34.jpg" },
+  { nama: "Mama Azka", kota: "Pati", foto: "foto35.jpg" },
+  { nama: "Dwina", kota: "Purworejo", foto: "foto36.jpg" },
+  { nama: "Diani", kota: "Sragen", foto: "foto37.jpg" },
+  { nama: "Nita", kota: "Tarakan", foto: "foto38.jpg" },
+  { nama: "Nurul", kota: "Sambas", foto: "foto39.jpg" },
+  { nama: "Rina", kota: "Lubuk Linggau", foto: "foto40.jpg" },
+  { nama: "Sri Wahyuni", kota: "Banjarmasin", foto: "foto41.jpg" },
+  { nama: "Kartika Sari", kota: "Madiun", foto: "foto42.jpg" },
+  { nama: "Indah Permata", kota: "Blitar", foto: "foto43.jpg" },
+  { nama: "Wahyu Ningsih", kota: "Jombang", foto: "foto44.jpg" },
+  { nama: "Hesti Rahayu", kota: "Klaten", foto: "foto45.jpg" },
+  { nama: "Fajarwati", kota: "Wonogiri", foto: "foto46.jpg" },
+  { nama: "Endang Susanti", kota: "Kebumen", foto: "foto47.jpg" },
+  { nama: "Puji Astuti", kota: "Magelang", foto: "foto48.jpg" },
+  { nama: "Kurniawati", kota: "Pekalongan", foto: "foto49.jpg" },
+  { nama: "Safitri", kota: "Tegal", foto: "foto50.jpg" },
+  { nama: "Rahmawati", kota: "Cirebon", foto: "foto51.jpg" },
+  { nama: "Susilowati", kota: "Garut", foto: "foto52.jpg" },
+  { nama: "Mega Puspita", kota: "Sukabumi", foto: "foto53.jpg" },
+  { nama: "Intan Maharani", kota: "Bogor", foto: "foto54.jpg" },
+  { nama: "Aulia Zahra", kota: "Bekasi", foto: "foto55.jpg" },
+  { nama: "Citra Dewi", kota: "Serang", foto: "foto56.jpg" },
+  { nama: "Salsabila", kota: "Pandeglang", foto: "foto57.jpg" },
+  { nama: "Zulfa Kamila", kota: "Lampung Tengah", foto: "foto58.jpg" },
+  { nama: "Vina Aprilia", kota: "Palembang", foto: "foto59.jpg" },
+  { nama: "Dahlia", kota: "Bengkalis", foto: "foto60.jpg" },
+  { nama: "Mira Santika", kota: "Pekanbaru", foto: "foto61.jpg" },
+  { nama: "Novianti", kota: "Padang", foto: "foto62.jpg" },
+  { nama: "Yanti", kota: "Bukittinggi", foto: "foto63.jpg" },
+  { nama: "Rosita", kota: "Medan", foto: "foto64.jpg" },
+  { nama: "Khairunnisa", kota: "Binjai", foto: "foto65.jpg" },
+  { nama: "Marlina", kota: "Banda Aceh", foto: "foto66.jpg" },
+  { nama: "Eka Putri", kota: "Singkawang", foto: "foto67.jpg" },
+  { nama: "Rizka Damayanti", kota: "Banjarbaru", foto: "foto68.jpg" },
+  { nama: "Tri Handayani", kota: "Sampit", foto: "foto69.jpg" },
+  { nama: "Shelly", kota: "Ketapang", foto: "foto70.jpg" },
+  { nama: "Amalia", kota: "Tenggarong", foto: "foto71.jpg" },
+  { nama: "Gita Savitri", kota: "Bontang", foto: "foto72.jpg" },
+  { nama: "Bella Marisa", kota: "Nunukan", foto: "foto73.jpg" },
+  { nama: "Cahyani", kota: "Malinau", foto: "foto74.jpg" },
+  { nama: "Oktavia", kota: "Mataram", foto: "foto75.jpg" },
+  { nama: "Kadek Ayu", kota: "Singaraja", foto: "foto76.jpg" },
+  { nama: "Putu Sri", kota: "Tabanan", foto: "foto77.jpg" },
+  { nama: "Ni Luh Sari", kota: "Gianyar", foto: "foto78.jpg" },
+  { nama: "Maria Goreti", kota: "Kupang", foto: "foto79.jpg" },
+  { nama: "Farida", kota: "Makassar", foto: "foto80.jpg" },
+  { nama: "Hasnah", kota: "Parepare", foto: "foto81.jpg" },
+  { nama: "Nurjanah", kota: "Palu", foto: "foto82.jpg" },
+  { nama: "Salma", kota: "Kendari", foto: "foto83.jpg" },
+  { nama: "Tasya", kota: "Manado", foto: "foto84.jpg" },
 
-    dataTestimoni.forEach(item => {
-      const card = document.createElement('div');
-      card.className = 'card';
-      card.innerHTML = `
-        <img src="${item.src}" alt="Testimoni ${item.name}" loading="lazy">
-        <div class="card-info">
-          <div class="buyer-name">${item.name}</div>
-          <div class="buyer-city"><span>📍</span><span>${item.city}</span></div>
-        </div>
-      `;
-      container.appendChild(card);
-    });
-  </script>
+  { nama: "Wulan Dari", kota: "Kediri", foto: "foto85.jpg" },
+  { nama: "Nia Kurnia", kota: "Cirebon", foto: "foto86.jpg" },
+  { nama: "Tari Putri", kota: "Madiun", foto: "foto87.jpg" },
+  { nama: "Yanti Rahma", kota: "Pekalongan", foto: "foto88.jpg" },
+  { nama: "Eka Safitri", kota: "Tegal", foto: "foto89.jpg" },
+  { nama: "Vivi Oktavia", kota: "Blitar", foto: "foto90.jpg" },
+  { nama: "Lia Amalia", kota: "Mojokerto", foto: "foto91.jpg" },
+  { nama: "Desi Pratiwi", kota: "Pasuruan", foto: "foto92.jpg" },
+  { nama: "Putri Maharani", kota: "Probolinggo", foto: "foto93.jpg" },
+  { nama: "Gita Permatasari", kota: "Jember", foto: "foto94.jpg" }
+];
+
+const grid = document.getElementById("testimoniGrid");
+grid.innerHTML = dataTestimoni.map(item => `
+  <div class="card">
+    <img src="${item.foto}" alt="${item.nama}" loading="lazy">
+    <div class="info">
+      <div class="nama">${item.nama}</div>
+      <div class="kota">${item.kota}</div>
+    </div>
+  </div>
+`).join("");
+</script>
 
 </body>
 </html>
