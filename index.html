@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Testimoni Pembelian Cream Pemutih Dayak Original</title>
+  <title>Testimoni Pembeli Resmi - Cream Pemutih Dayak Original</title>
   <style>
     :root {
-      --bg: #0f1115;
-      --card: #181c23;
-      --card-border: #2b313d;
-      --gold: #e0b354;
-      --gold-soft: rgba(224, 179, 84, 0.14);
-      --text: #f3f4f6;
-      --muted: #a1a8b3;
+      --bg: #0e1013;
+      --card: #171a20;
+      --border: #2a2f3a;
+      --gold: #e5b85c;
+      --gold-bg: rgba(229, 184, 92, 0.12);
+      --text: #f5f6f8;
+      --muted: #b0b7c3;
       --star: #22c55e;
       --pin: #ef4444;
     }
@@ -27,82 +27,76 @@
       background: var(--bg);
       color: var(--text);
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.5;
-      padding: 20px 14px 48px;
+      padding: 12px 10px 36px;
     }
 
-    .container {
-      max-width: 960px;
+    .wrap {
+      max-width: 540px;
       margin: 0 auto;
     }
 
-    header {
+    .header-box {
+      background: linear-gradient(180deg, #1b1f27 0%, #13161c 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 12px;
       text-align: center;
-      background: linear-gradient(180deg, #1d222b 0%, #14181f 100%);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 24px 18px;
-      margin-bottom: 20px;
+      margin-bottom: 12px;
     }
 
-    header h1 {
+    .top-pill {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 1px;
       color: var(--gold);
-      font-size: clamp(1.35rem, 4vw, 2rem);
-      letter-spacing: 0.4px;
+      background: var(--gold-bg);
+      border: 1px solid rgba(229, 184, 92, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--gold);
       margin-bottom: 6px;
     }
 
-    header p {
+    .meta {
+      font-size: 0.78rem;
       color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .summary-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      margin-top: 14px;
-    }
-
-    .badge {
-      padding: 6px 13px;
-      border-radius: 999px;
-      background: var(--gold-soft);
-      border: 1px solid rgba(224, 179, 84, 0.35);
-      color: var(--text);
-      font-size: 0.85rem;
-      font-weight: 600;
     }
 
     .stars {
       color: var(--star);
-      letter-spacing: 1px;
+      letter-spacing: 0.5px;
     }
 
-    .grid {
+    .grid-2 {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
     }
 
     .card {
       background: var(--card);
-      border: 1px solid var(--card-border);
-      border-radius: 14px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
     }
 
-    .photo-box {
+    .img-wrap {
       width: 100%;
       aspect-ratio: 3 / 4;
-      background: #111419;
+      background: #101318;
       overflow: hidden;
     }
 
-    .photo-box img {
+    .img-wrap img {
       width: 100%;
       height: 100%;
       object-fit: cover;
@@ -110,34 +104,26 @@
       cursor: pointer;
     }
 
-    .card-body {
-      padding: 14px 16px;
+    .info {
+      padding: 9px 8px 10px;
+      text-align: center;
     }
 
-    .buyer-name {
-      font-size: 1.05rem;
+    .name {
+      font-size: 0.92rem;
       font-weight: 700;
       color: var(--text);
+      line-height: 1.25;
     }
 
-    .buyer-city {
-      font-size: 0.9rem;
-      color: var(--gold);
+    .city {
+      font-size: 0.78rem;
+      color: var(--muted);
       margin-top: 3px;
     }
 
     .pin {
       color: var(--pin);
-    }
-
-    .verified {
-      display: inline-block;
-      margin-top: 8px;
-      font-size: 0.78rem;
-      color: #cbd5e1;
-      background: rgba(255, 255, 255, 0.05);
-      padding: 3px 9px;
-      border-radius: 6px;
     }
 
     .lightbox {
@@ -147,7 +133,7 @@
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 16px;
+      padding: 14px;
       z-index: 999;
     }
 
@@ -158,40 +144,26 @@
     .lightbox img {
       max-width: 100%;
       max-height: 90vh;
-      border-radius: 12px;
+      border-radius: 10px;
       border: 1px solid var(--gold);
-    }
-
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      margin-top: 28px;
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>CREAM PEMUTIH DAYAK ORIGINAL</h1>
-      <p>Dokumentasi Pembelian &amp; Testimoni Pelanggan</p>
-      <div class="summary-row">
-        <span class="badge"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0</span>
-        <span class="badge">1.500+ Pembelian</span>
-        <span class="badge">13RB+ Pengunjung</span>
-        <span class="badge" id="totalCount">Memuat...</span>
+  <div class="wrap">
+    <header class="header-box">
+      <div class="top-pill">TESTIMONI PEMBELI RESMI</div>
+      <h1 class="title">Cream Pemutih Dayak Original</h1>
+      <div class="meta">
+        <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0 &bull; 1.500+ Terjual &bull; 13RB+ Pengunjung
       </div>
     </header>
 
-    <main class="grid" id="buyersGrid"></main>
-
-    <footer>
-      Cream Pemutih Dayak Original &bull; Testimoni Pembelian Pelanggan
-    </footer>
+    <main class="grid-2" id="grid"></main>
   </div>
 
-  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-    <img id="lightboxImg" src="" alt="Preview Testimoni" />
+  <div class="lightbox" id="lightbox" onclick="closeLb()">
+    <img id="lbImg" src="" alt="Preview" />
   </div>
 
   <script>
@@ -216,35 +188,29 @@
       { name: "Diani", city: "Sragen", img1: "foto54.jpg", img2: "foto54.jpg" }
     ];
 
-    const grid = document.getElementById("buyersGrid");
-    const totalCount = document.getElementById("totalCount");
-
-    totalCount.textContent = `${buyers.length} Testimoni Tampil`;
+    const grid = document.getElementById("grid");
 
     buyers.forEach((item) => {
       const card = document.createElement("article");
       card.className = "card";
       card.innerHTML = `
-        <div class="photo-box">
-          <img src="${item.img1}" alt="Testimoni ${item.name} - ${item.city}" loading="lazy" onclick="openLightbox('${item.img1}')" />
+        <div class="img-wrap">
+          <img src="${item.img1}" alt="${item.name} - ${item.city}" loading="lazy" onclick="openLb('${item.img1}')" />
         </div>
-        <div class="card-body">
-          <div class="buyer-name">${item.name}</div>
-          <div class="buyer-city"><span class="pin">&#128205;</span> ${item.city}</div>
-          <div class="verified">Pembelian Terverifikasi</div>
+        <div class="info">
+          <div class="name">${item.name}</div>
+          <div class="city"><span class="pin">&#128205;</span> ${item.city}</div>
         </div>
       `;
       grid.appendChild(card);
     });
 
-    function openLightbox(src) {
-      const lb = document.getElementById("lightbox");
-      const img = document.getElementById("lightboxImg");
-      img.src = src;
-      lb.classList.add("active");
+    function openLb(src) {
+      document.getElementById("lbImg").src = src;
+      document.getElementById("lightbox").classList.add("active");
     }
 
-    function closeLightbox() {
+    function closeLb() {
       document.getElementById("lightbox").classList.remove("active");
     }
   </script>
